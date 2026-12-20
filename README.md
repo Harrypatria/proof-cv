@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner_proofcv.png" alt="Proof CV - AI Agent Banner" width="100%" />
+  <img src="./assets/banner_proofcv.jpeg" alt="Proof CV - AI Agent Banner" width="100%" />
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 
 **Make every claim earn its place.** Evidence-first CV, résumé and application engineering for human readers, not AI-detector theatre.
 
-📦 **On npm:** [`npm install proof-cv`](https://www.npmjs.com/package/proof-cv) · 📚 **Docs and demo:** [the annotated worked example below](#see-the-difference) · ⭐ **If this is useful, star the repo** so others can find it.
+📦 **On npm:** [`npm install proof-cv`](https://www.npmjs.com/package/proof-cv) · **Docs and demo:** [the annotated worked example below](#see-the-difference) · **If this is useful, star the repo** so others can find it.
 
 [![Tests](https://github.com/Harrypatria/proof-cv/actions/workflows/tests.yml/badge.svg)](https://github.com/Harrypatria/proof-cv/actions/workflows/tests.yml)
 [![npm version](https://img.shields.io/npm/v/proof-cv.svg?logo=npm&label=npm)](https://www.npmjs.com/package/proof-cv)
