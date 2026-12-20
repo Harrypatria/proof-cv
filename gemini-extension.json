@@ -1,0 +1,7 @@
+{
+  "name": "proof-cv",
+  "version": "2.1.0",
+  "description": "Evidence-first CV and application skill. Anti-generic writing, traceable claims, factual QA and human approval.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {}
+}

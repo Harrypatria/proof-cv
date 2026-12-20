@@ -1,0 +1,14 @@
+{
+  "name": "proof-cv",
+  "displayName": "Proof CV",
+  "version": "2.1.0",
+  "description": "Evidence-first CV, r\u00e9sum\u00e9 and career/academic application skill.",
+  "author": {
+    "name": "Harrypatria"
+  },
+  "repository": "https://github.com/Harrypatria/proof-cv",
+  "license": "MIT",
+  "skills": [
+    "./skills/proof-cv"
+  ]
+}

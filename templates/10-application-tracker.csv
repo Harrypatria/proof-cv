@@ -1,0 +1,2 @@
+application_id,organisation,opportunity,country,opportunity_type,source_url,deadline,deadline_timezone,submitted_on,status,next_action,next_action_due,outcome,notes
+APP-001,[Organisation],[Role or programme],[Country],employment,[Official URL],[YYYY-MM-DDTHH:MM:SS],[IANA zone],,researching,[Next concrete action],[YYYY-MM-DD],,[No sensitive details]

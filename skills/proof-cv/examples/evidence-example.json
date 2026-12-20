@@ -1,0 +1,20 @@
+{
+  "id": "PROJ-001",
+  "category": "project",
+  "claim": "Built a small dashboard to consolidate weekly operational reports.",
+  "date_or_range": "2025",
+  "role_and_scope": "Individual contributor; prototype for a four-person team.",
+  "actions": [
+    "cleaned source spreadsheets",
+    "defined a consistent set of fields",
+    "created dashboard views"
+  ],
+  "outcome": "Reduced manual consolidation steps; exact time saving was not measured.",
+  "source": "Fictional illustrative example; replace with user evidence.",
+  "confidence": "unverified",
+  "confidentiality": "No real client or employer data included.",
+  "target_criteria": [
+    "data analysis",
+    "process improvement"
+  ]
+}

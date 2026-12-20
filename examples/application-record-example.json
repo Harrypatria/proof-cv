@@ -1,0 +1,16 @@
+{
+  "application_id": "APP-DEMO-001",
+  "organisation": "Example Institute (fictional)",
+  "opportunity": "Research Assistant (fictional example)",
+  "country": "Exampleland",
+  "opportunity_type": "employment",
+  "source_url": null,
+  "deadline": null,
+  "deadline_timezone": null,
+  "submitted_on": null,
+  "status": "researching",
+  "next_action": "Check the official role specification",
+  "next_action_due": null,
+  "outcome": null,
+  "notes": "Synthetic fixture only; contains no real applicant data."
+}

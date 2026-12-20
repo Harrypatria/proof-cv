@@ -1,0 +1,20 @@
+{
+  "id": "PROJ-001",
+  "category": "project",
+  "claim": "Built three dashboard views for a four-person operations team, consolidating six weekly spreadsheets and reducing report preparation from 90 to 35 minutes.",
+  "date_or_range": "2025",
+  "role_and_scope": "Individual contributor; weekly operations reporting for a four-person team.",
+  "actions": [
+    "cleaned six source spreadsheets",
+    "standardised eight fields",
+    "built three dashboard views"
+  ],
+  "outcome": "Weekly report preparation changed from 90 to 35 minutes in the fictional team time log.",
+  "source": "DEMO-LOG-001 — fictional training artefact; not a real applicant record.",
+  "confidence": "document-supported",
+  "confidentiality": "Synthetic example only.",
+  "target_criteria": [
+    "data analysis",
+    "process improvement"
+  ]
+}

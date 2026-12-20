@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+# Keep real personal records out of version control:
+my-data/master-profile.md
+my-data/preferences.local.yml
+my-data/tracker.local.csv
+my-data/private/
+*.personal.docx
+*.personal.pdf
+
+# Local agent state and private application material
+.agents/local/
+.claude/settings.local.json
+my-data/*.local.*
+my-data/private/**
+application-workspace/**

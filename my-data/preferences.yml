@@ -1,0 +1,23 @@
+# User-editable preferences. This is a template, not a source of factual claims.
+language: English
+secondary_languages: []
+tone: clear, natural, confident, evidence-led
+spelling_variant: ask-per-target
+target_region: ask-per-application
+document_preferences:
+  professional_resume_pages: follow_target_instructions
+  academic_cv_length: follow_discipline_and_target_instructions
+  file_formats: [docx, pdf]
+  layout: readable_semantic_single_column_by_default
+privacy:
+  minimise_personal_data: true
+  include_photo: only_if_explicitly_required_and_user_approves
+  include_full_address: only_if_necessary_and_user_approves
+  never_store_identity_numbers: true
+  never_store_passwords: true
+application:
+  notice_period: unknown
+  earliest_start_date: unknown
+  salary_expectation: ask-per-role
+  work_authorisation: ask-per-country-and-role
+  deadline_timezone: record-from-official-source

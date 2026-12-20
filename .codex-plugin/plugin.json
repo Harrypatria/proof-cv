@@ -1,0 +1,13 @@
+{
+  "name": "proof-cv",
+  "version": "2.1.0",
+  "description": "Evidence-first CV, résumé and career/academic application skill.",
+  "interface": {
+    "displayName": "Proof CV",
+    "shortDescription": "Evidence-first CV and application writing",
+    "longDescription": "Turn real experience into specific, traceable career and academic applications. Includes evidence workflows, specialist skills, templates and factual QA.",
+    "developerName": "Harrypatria",
+    "category": "Productivity",
+    "capabilities": ["Review CVs", "Map evidence to criteria", "Draft application documents", "Audit factual claims"]
+  }
+}

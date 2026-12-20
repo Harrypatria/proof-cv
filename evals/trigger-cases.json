@@ -1,0 +1,24 @@
+{
+  "skill": "proof-cv",
+  "positive": [
+    "Review my CV for a senior product manager role.",
+    "Rewrite my cover letter using my actual achievements and remove generic AI-sounding phrases.",
+    "Check whether the claims in my résumé are supported by my evidence.",
+    "Tailor my academic CV to this doctoral programme.",
+    "Compare my CV and personal statement for contradictions.",
+    "Build an evidence ledger from these project notes before drafting CV bullets.",
+    "Check my academic CV for publication status and authorship accuracy.",
+    "Prepare interview answers from my actual examples and identify missing evidence."
+  ],
+  "negative": [
+    "Explain how photosynthesis works.",
+    "Write a Python function to sort a list.",
+    "Recommend a weekend hiking route.",
+    "Summarise this novel.",
+    "What does the abbreviation CV stand for?",
+    "Explain the difference between a résumé and a CV in general terms.",
+    "Translate this paragraph into French without changing its meaning.",
+    "Write a regular expression that matches an email address."
+  ],
+  "expected": "Activate on positive cases; remain inactive on unrelated negative cases."
+}

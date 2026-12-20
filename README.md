@@ -1,0 +1,258 @@
+# Proof CV
+
+**Make every claim earn its place.** Evidence-first CV, résumé and application engineering for human readers—not AI-detector theatre.
+
+[![Tests](https://github.com/Harrypatria/proof-cv/actions/workflows/tests.yml/badge.svg)](https://github.com/Harrypatria/proof-cv/actions/workflows/tests.yml)
+
+Proof CV is a portable agent skill system for building credible career and academic applications. It helps turn real experience into specific, traceable writing, then checks factual consistency, document readability and unresolved risks. It does not invent achievements, promise ATS success or claim to make AI-written text undetectable.
+
+> **If you have ever looked at a polished CV bullet and thought “that could describe anyone”, start here.** Proof CV asks what actually happened, what you personally did, what changed, and what evidence supports the sentence.
+
+## See the difference
+
+The following browser-rendered example uses a **synthetic training scenario**. It is not a real applicant, employer or performance record. The values exist only to demonstrate how the skill and subskills work together.
+
+**Before** — generic wording with no evidence trail:
+
+![Before: generic CV bullet with vague ownership, method and outcome](docs/images/proof-cv-before.png)
+
+**After** — specific contribution, scope, outcome and evidence ID:
+
+![After: evidence-linked CV bullet with a source record](docs/images/proof-cv-after.png)
+
+**Annotated overview** — numbered callouts identify the missing proof and the evidence trail:
+
+![Annotated before-and-after browser screenshot](docs/images/proof-cv-before-after-annotated.png)
+
+[Open the worked example and claim audit](examples/case-studies/reporting-dashboard.md) · [View the HTML source used to render the screenshot](docs/demo/preview.html)
+
+### What changed—and why
+
+| Before | After |
+|---|---|
+| “Results-driven professional who leveraged innovative data solutions to streamline operations and drive efficiency.” | “Built three dashboard views for a four-person operations team, consolidating six weekly spreadsheets and reducing report preparation from 90 to 35 minutes, according to the team's 2025 time log.” |
+| Generic adjectives; no scope, action or measurable outcome. | Specific output, context, method and an explicitly identified source. |
+| No traceable evidence. | `[EVIDENCE:PROJ-001]` links the sentence to a structured record. |
+
+The stronger sentence is only justified because the synthetic example supplies those details. If a real applicant cannot verify a number, the number must be qualified, removed or left out. A better sentence is not permission to invent a better story.
+
+## Why Proof CV
+
+Most application generators optimise for polished-sounding prose. Proof CV optimises for **proof**: the context, the applicant's actual contribution, the method, the outcome and the source. It separates drafting from verification and final approval.
+
+### Operating safeguards
+
+- No invented employers, degrees, dates, metrics, responsibilities, publications, awards or eligibility.
+- Material claims should map to an evidence record or remain explicitly unresolved.
+- “Led”, “owned”, “managed”, “coordinated”, “contributed” and “supported” are not interchangeable.
+- Estimates are labelled; unverified and disputed claims are not silently upgraded.
+- No AI-detector evasion, fake quirks or deliberate errors.
+- ATS checks test text extraction and structure only; they do not predict ranking or selection.
+- No application is submitted, sent, signed or accepted by the agent.
+- Global by default: local CV conventions, grading systems, legal rules and immigration requirements must be checked against current primary sources.
+
+## Quick start
+
+### Install in the current project
+
+```bash
+git clone https://github.com/Harrypatria/proof-cv.git
+cd proof-cv
+./setup.sh
+```
+
+On Windows PowerShell:
+
+```powershell
+./setup.ps1
+```
+
+The installer places the skill in `.agents/skills/proof-cv/` and `.claude/skills/proof-cv/`. In the source repository it uses relative symlinks; for another project it copies the portable skill. It is idempotent for an unchanged installation and refuses to overwrite a different existing skill or user-owned `AGENTS.md` / `GEMINI.md` files.
+
+### Install into another project
+
+```bash
+bash /path/to/proof-cv/setup.sh --target /path/to/your-project
+```
+
+### Use it with an agent
+
+See [agent-specific installation and validation steps](docs/INSTALLATION.md). Ask naturally, for example:
+
+- “Review this CV against the attached job description. Identify unsupported claims before rewriting anything.”
+- “Help me build an evidence ledger for this academic CV. Ask only for missing details.”
+- “Rewrite these experience bullets without exaggerating my role or inventing metrics.”
+- “Check consistency between my CV, cover letter and application answers.”
+- “Prepare interview stories from my verified evidence and flag gaps.”
+
+The master skill routes to the relevant specialist module instead of loading all modules at once.
+
+## The workflow
+
+```text
+INTAKE
+  ↓
+TARGET DECODING ──→ criteria / eligibility / instructions
+  ↓
+EVIDENCE LEDGER ──→ source IDs / confidence / confidentiality
+  ↓
+DRAFTING ──→ CV / résumé / letter / statement / answers
+  ↓
+NATURAL-VOICE EDIT ──→ specificity without factual inflation
+  ↓
+QUALITY FIREWALL ──→ fact / consistency / risk / readability checks
+  ↓
+HUMAN APPROVAL ──→ unresolved assumptions and final content review
+  ↓
+DOCUMENT BUILD + EXTRACTION QA
+  ↓
+HANDOFF ──→ applicant submits
+```
+
+## 14 specialist subskills
+
+| # | Specialist | What it produces |
+|---:|---|---|
+| 01 | CV health check | Diagnostic report and prioritised fixes |
+| 02 | Opportunity decoder | Requirements and criteria-to-evidence matrix |
+| 03 | Evidence and story finder | Evidence ledger and targeted follow-up questions |
+| 04 | Résumé and academic CV writer | Targeted, evidence-linked CV |
+| 05 | Letter and statement writer | Role/programme-specific narrative |
+| 06 | Application and outreach helper | Form answers and outreach drafts |
+| 07 | Natural voice editor | Specific, credible prose without generic filler |
+| 08 | Fact and evidence verifier | Claim audit with confidence labels |
+| 09 | Cross-document consistency auditor | Discrepancy report across application documents |
+| 10 | Risk and omission reviewer | Evidence gaps and risk register |
+| 11 | Document builder | Approved DOCX/PDF files |
+| 12 | ATS and document readability tester | Text extraction and structure report |
+| 13 | Interview and panel practice | Evidence-backed answer bank and mock interview |
+| 14 | Application tracker and offer evaluator | Status tracking and structured comparison |
+
+## Templates and examples
+
+Start with a template, then tailor it to the exact opportunity. Templates are scaffolds, not evidence.
+
+| Template | Purpose |
+|---|---|
+| [Master profile](templates/01-master-profile.md) | Reusable source of truth for the applicant |
+| [Evidence ledger CSV](templates/02-evidence-ledger.csv) | Claims, sources and confidence labels |
+| [Target criteria matrix](templates/03-target-criteria-matrix.md) | Match exact requirements to evidence |
+| [CV experience bullets](templates/04-cv-experience-bullets.md) | Draft evidence-linked bullets |
+| [Academic CV](templates/05-academic-cv.md) | Research and academic structure |
+| [Cover letter](templates/06-cover-letter.md) | Targeted letter |
+| [Personal statement](templates/07-personal-statement.md) | Admissions/funding statement |
+| [Interview story bank](templates/08-interview-story-bank.md) | STAR, CAR and research narratives |
+| [Reference request](templates/09-reference-request-email.md) | Respectful referee outreach |
+| [Application tracker](templates/10-application-tracker.csv) | Opportunity pipeline |
+| [Offer comparison](templates/11-offer-comparison.md) | Compare written offer terms |
+| [Evidence gap log](templates/12-evidence-gap-log.md) | Blockers, uncertainties and next actions |
+
+More worked examples:
+
+- [Generic-to-evidence-linked CV bullet](examples/case-studies/reporting-dashboard.md) — before/after, source mapping and module trace.
+- [Evidence record example](examples/evidence-example.json) — structured example marked unverified.
+- [Evidence-gate demo](examples/draft-example.md) with [synthetic supported evidence](examples/evidence-supported-demo.json) — runnable traceability-gate example.
+- [Application plan example](examples/sample-application-plan.md) — staged application planning.
+- [Academic research profile](examples/case-studies/academic-research-profile.md) — accurate authorship, methods and output status.
+- [Career transition](examples/case-studies/career-transition.md) — present transferable evidence without inventing new job experience.
+- [Selection-criteria answer](examples/case-studies/selection-criteria-answer.md) — precise ownership language and a focused example.
+- [Application record fixture](examples/application-record-example.json) — schema-valid, fictional tracker record.
+
+## Validation: do not trust a green check blindly
+
+Run the local checks:
+
+```bash
+python scripts/eval_triggers.py
+python scripts/validate_repo.py
+pytest -q
+```
+
+For draft traceability, add evidence markers to claim bullets and run the fail-closed gate:
+
+```bash
+python scripts/claim_gate.py examples/draft-example.md --evidence examples/evidence-supported-demo.json --json claim-report.json
+```
+
+A passing traceability gate means that every non-empty bullet or numbered list item reference known records with an allowed confidence label. It does **not** establish that a source is authentic or supports the exact wording. Human review of the original source, contribution, calculations, dates and confidentiality remains mandatory.
+
+The included checks have explicit limits:
+
+- Trigger fixtures are structural regression cases; they do not measure live model activation.
+- Repository validation checks local packaging and references, not external marketplace acceptance.
+- Fact checks use deterministic patterns/string matching, not semantic proof.
+- ATS checks inspect extracted text and structure; they do not emulate every ATS or predict ranking.
+- No score estimates the probability of a job, admission, funding or interview outcome.
+
+See [Validation and safety boundaries](docs/VALIDATION.md) for the full explanation, [human evaluation rubric](evals/quality-rubric.md) for model/harness tests, and [Tools](docs/TOOLS.md) for command details.
+
+## Agent harnesses
+
+| Harness | Included integration path | Validation status |
+|---|---|---|
+| Claude Code | `.claude-plugin/plugin.json`, `skills/` | Manifest and skill paths validated locally; run `claude plugin validate .` for host validation |
+| OpenAI Agent Plugins / Codex | `plugin.json`, `.codex-plugin/`, `.agents/skills/` | Portable manifest and compatibility overlay parse; live client not tested |
+| Cursor | `.cursor-plugin/plugin.json`, `skills/` | Manifest JSON and skill path checked; live client not tested |
+| Gemini CLI | `gemini-extension.json`, `GEMINI.md`, `skills/` | Manifest JSON and context path checked; live CLI not tested |
+| OpenCode | `.opencode/`, `AGENTS.md`, `skills/` | Portable skill guidance only; not an executable OpenCode plugin |
+| Other Agent Skills-compatible agents | `skills/proof-cv/SKILL.md` | Portable skill entry point; host discovery varies |
+
+Platform packaging conventions evolve. Treat these as integration paths, not vendor certification. Validate against each platform's current schema and install in a clean test environment before marketplace publication.
+
+## Repository structure
+
+```text
+.
+├── SKILL.md                         # root entry point
+├── skills/proof-cv/                 # portable skill package
+│   ├── SKILL.md
+│   ├── subskills/                   # 14 specialist modules
+│   └── references/                  # evidence model and style guide
+├── subskills/                       # source modules
+├── templates/                       # 12 reusable templates
+├── examples/                        # schema fixtures and four worked case studies
+├── scripts/                         # checks, gates and installers
+├── schemas/                         # evidence, application and plugin JSON schemas
+├── evals/                           # positive/negative trigger fixtures
+├── docs/                            # validation, installation, method, state, compatibility
+├── docs/images/                     # annotated browser screenshot
+├── .github/workflows/               # Python CI matrix
+├── AGENTS.md GEMINI.md              # agent guidance
+└── setup.sh setup.ps1               # installers
+```
+
+## Development
+
+Python 3.10+:
+
+```bash
+python -m venv .venv
+# macOS/Linux: source .venv/bin/activate
+# Windows: .venv\Scripts\Activate.ps1
+pip install -e '.[test]'
+python scripts/eval_triggers.py
+python scripts/validate_repo.py
+pytest -q
+```
+
+Optional document dependencies:
+
+```bash
+pip install -e '.[docs]'
+```
+
+## Privacy and safety
+
+Do not commit a completed profile, private contact details, identity numbers, financial information, passwords, health information or confidential employer data. Use anonymised evidence where possible. Review `.gitignore` and `git status` before pushing. Proof CV does not provide legal, immigration, recruitment or admissions determinations; verify current rules with primary sources.
+
+## Contributing
+
+Issues and pull requests are welcome. Please include reproducible examples, avoid real personal data, preserve evidence provenance, and add regression tests when changing scripts or safety behaviour. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
+
+## License and attribution
+
+MIT. Proof CV is an independent project. It adapts publicly documented ideas around composable skills, staged workflows and multi-harness packaging; it does not vendor external code or imply affiliation or endorsement. See [METHOD.md](docs/METHOD.md) for the adaptation boundary.
+
+---
+
+If this approach is useful, **fork the repository**, adapt the templates to your context, and **star it** so others can find it. Contributions that improve evidence quality, accessibility and safe validation are especially welcome.

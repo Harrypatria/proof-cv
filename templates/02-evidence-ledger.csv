@@ -1,0 +1,2 @@
+id,category,claim,date_or_range,role_and_scope,actions,outcome,source,confidence,confidentiality,target_criteria
+PROJ-001,project,"[Factual claim]","[YYYY or range]","[Your role and scope]","[Action 1; Action 2]","[Outcome; state if not measured]","[Source / artefact]",unverified,"[Public / anonymised / confidential]","[Criterion]"

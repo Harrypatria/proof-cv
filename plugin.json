@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "proof-cv",
+  "version": "2.1.0",
+  "description": "Evidence-first CV, r\u00e9sum\u00e9 and career/academic application skill. Traceable claims, natural voice, factual QA and human approval.",
+  "author": {
+    "name": "Harrypatria",
+    "url": "https://github.com/Harrypatria"
+  },
+  "repository": "https://github.com/Harrypatria/proof-cv",
+  "license": "MIT",
+  "keywords": [
+    "career",
+    "cv",
+    "resume",
+    "academic",
+    "evidence",
+    "applications"
+  ]
+}
