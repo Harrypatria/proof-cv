@@ -3,9 +3,7 @@
 </p>
 
 <p align="center">
-  <em>Proof CV turning a generic CV bullet into a specific, source-linked sentence.</em>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Harrypatria/proof-cv/releases/download/v2.1.5/proof-cv-demo1.webm">Watch the full-quality WebM with audio (47 MB)</a>
+  <img src="./assets/proof-cv-demo.webp" alt="Proof CV demo: turning a generic CV bullet into a specific, source-linked sentence" width="100%" />
 </p>
 
 **Make every claim earn its place.** Evidence-first CV, résumé and application engineering for human readers, not AI-detector theatre.
