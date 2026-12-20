@@ -1,0 +1,37 @@
+{
+  "name": "proof-cv",
+  "owner": {
+    "name": "Harrypatria",
+    "url": "https://github.com/Harrypatria"
+  },
+  "metadata": {
+    "description": "Evidence-first CV, resume and application skill marketplace. One plugin: proof-cv.",
+    "version": "2.1.2"
+  },
+  "plugins": [
+    {
+      "name": "proof-cv",
+      "source": "./",
+      "description": "Evidence-first CV, resume and career or academic application skill. Traceable claims, natural voice, factual QA and human approval before export. No AI-detector theatre, no ATS promises.",
+      "version": "2.1.2",
+      "author": {
+        "name": "Harrypatria",
+        "url": "https://github.com/Harrypatria"
+      },
+      "homepage": "https://github.com/Harrypatria/proof-cv#readme",
+      "repository": "https://github.com/Harrypatria/proof-cv",
+      "license": "MIT",
+      "keywords": [
+        "cv",
+        "resume",
+        "cover-letter",
+        "personal-statement",
+        "application",
+        "evidence-based",
+        "career",
+        "academic"
+      ],
+      "category": "productivity"
+    }
+  ]
+}

@@ -77,6 +77,16 @@ Most application generators optimise for polished-sounding prose. Proof CV optim
 
 ## Quick start
 
+### Option A1, add as a Claude Code marketplace (in-app)
+
+In Claude Code, open **Settings -> Plugins -> Add marketplace** and paste:
+
+```
+https://github.com/Harrypatria/proof-cv
+```
+
+Claude Code reads [.claude-plugin/marketplace.json](.claude-plugin/marketplace.json), lists `proof-cv` as the available plugin and installs it on confirmation.
+
 ### Option A, install from npm (fastest)
 
 ```bash
