@@ -12,18 +12,6 @@
 [![Last commit](https://img.shields.io/github/last-commit/Harrypatria/proof-cv?logo=git)](https://github.com/Harrypatria/proof-cv/commits/main)
 [![Repo size](https://img.shields.io/github/repo-size/Harrypatria/proof-cv)](https://github.com/Harrypatria/proof-cv)
 
-### Maintainer achievements
-
-[![GitHub Pull Shark](https://img.shields.io/badge/GitHub-Pull_Shark-0D1117?logo=github&logoColor=white&labelColor=0D1117)](https://github.com/Harrypatria?achievement=pull-shark&tab=achievements)
-[![GitHub Pair Extraordinaire](https://img.shields.io/badge/GitHub-Pair_Extraordinaire-0D1117?logo=github&logoColor=white&labelColor=0D1117)](https://github.com/Harrypatria?achievement=pair-extraordinaire&tab=achievements)
-[![GitHub Starstruck](https://img.shields.io/badge/GitHub-Starstruck-0D1117?logo=github&logoColor=white&labelColor=0D1117)](https://github.com/Harrypatria?achievement=starstruck&tab=achievements)
-[![GitHub Quickdraw](https://img.shields.io/badge/GitHub-Quickdraw-0D1117?logo=github&logoColor=white&labelColor=0D1117)](https://github.com/Harrypatria?achievement=quickdraw&tab=achievements)
-[![GitHub YOLO](https://img.shields.io/badge/GitHub-YOLO-0D1117?logo=github&logoColor=white&labelColor=0D1117)](https://github.com/Harrypatria?achievement=yolo&tab=achievements)
-
-Live GitHub trophy wall (updated automatically from @Harrypatria's profile):
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Harrypatria&theme=flat&column=7&margin-w=10&margin-h=10&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
-
 Proof CV is a portable agent skill system for building credible career and academic applications. It helps turn real experience into specific, traceable writing, then checks factual consistency, document readability and unresolved risks. It does not invent achievements, promise ATS success or claim to make AI-written text undetectable.
 
 > **If you have ever looked at a polished CV bullet and thought “that could describe anyone”, start here.** Proof CV asks what actually happened, what you personally did, what changed, and what evidence supports the sentence.
