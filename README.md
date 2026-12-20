@@ -171,7 +171,7 @@ Each subskill is directly callable as a slash command from any Claude harness th
 
 | # | Slash command | What it produces |
 |---:|---|---|
-| 01 | `/proof-cv:proof-cv-cv-health-check` | Diagnostic report and prioritised fixes |
+| 01 | `/proof-cv:proof-cv-health-check` | Diagnostic report and prioritised fixes |
 | 02 | `/proof-cv:proof-cv-opportunity-decoder` | Requirements and criteria-to-evidence matrix |
 | 03 | `/proof-cv:proof-cv-evidence-finder` | Evidence ledger and targeted follow-up questions |
 | 04 | `/proof-cv:proof-cv-resume-writer` | Targeted, evidence-linked CV or academic CV |
