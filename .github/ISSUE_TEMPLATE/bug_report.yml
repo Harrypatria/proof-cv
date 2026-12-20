@@ -1,0 +1,52 @@
+name: Bug report
+description: Report a defect in the Proof CV skill, a subskill, a template or the setup script.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please do **not** paste any
+        private applicant data (real CVs, letters, emails or contact details)
+        into this issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the defect and what you expected instead.
+      placeholder: Describe the defect and the expected behaviour.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Minimal, synthetic input that triggers the defect.
+      placeholder: |
+        1. Loaded subskill 07 ...
+        2. Fed the synthetic input below ...
+        3. Observed ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Proof CV version
+      description: Tag or commit SHA.
+      placeholder: v2.1.0
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Host agent
+      description: Which agent runtime (Claude Code, Codex, Cursor, Gemini, OpenCode, other).
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: I confirm this report contains only synthetic or anonymised data.
+          required: true
