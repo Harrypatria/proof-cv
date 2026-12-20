@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="./assets/proof-cv-cognitive-hud.svg" alt="Proof CV - AI Agent Banner" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/proof-cv-demo.webp" alt="Proof CV demo: turning a generic CV bullet into a specific, source-linked sentence" width="100%" />
+  <img src="./assets/banner_proofcv.png" alt="Proof CV - AI Agent Banner" width="100%" />
 </p>
 
 <p align="center">
