@@ -48,7 +48,8 @@
     ".claude-plugin/",
     ".codex-plugin/",
     ".cursor-plugin/",
-    ".opencode/"
+    ".opencode/",
+    "assets/"
   ],
   "scripts": {
     "test": "python -m pytest tests -q",
@@ -58,8 +59,5 @@
   },
   "engines": {
     "node": ">=18"
-  },
-  "dependencies": {
-    "proof-cv": "^0.0.0-stage"
   }
 }
