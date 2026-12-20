@@ -20,15 +20,7 @@ Proof CV is a portable agent skill system for building credible career and acade
 
 The following browser-rendered example uses a **synthetic training scenario**. It is not a real applicant, employer or performance record. The values exist only to demonstrate how the skill and subskills work together.
 
-**Before**, generic wording with no evidence trail:
-
-![Before: generic CV bullet with vague ownership, method and outcome](docs/images/proof-cv-before.png)
-
-**After**, specific contribution, scope, outcome and evidence ID:
-
-![After: evidence-linked CV bullet with a source record](docs/images/proof-cv-after.png)
-
-**Annotated before-and-after**, red callouts mark the three weak spots the subskills surface, green callouts mark the specific gains that replace them:
+**Before-and-after the agent skill**, red callouts mark the three weak spots the subskills surface, green callouts mark the specific gains that replace them:
 
 ![Annotated before-and-after browser screenshot with red callouts on missing ownership, method and outcome in the Before card, and green callouts on specific scope and the linked evidence record in the After card](docs/images/proof-cv-before-after-annotated.png)
 
