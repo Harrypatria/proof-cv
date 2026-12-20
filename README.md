@@ -1,3 +1,5 @@
+<div align="center">
+
 <p align="center">
   <img src="./assets/banner_proofcv.jpeg" alt="Proof CV - AI Agent Banner" width="100%" />
 </p>
@@ -19,6 +21,8 @@
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Last commit](https://img.shields.io/github/last-commit/Harrypatria/proof-cv?logo=git)](https://github.com/Harrypatria/proof-cv/commits/main)
 [![Repo size](https://img.shields.io/github/repo-size/Harrypatria/proof-cv)](https://github.com/Harrypatria/proof-cv)
+
+</div>
 
 Proof CV is a portable agent skill system for building credible career and academic applications. It helps turn real experience into specific, traceable writing, then checks factual consistency, document readability and unresolved risks. It does not invent achievements, promise ATS success or claim to make AI-written text undetectable.
 
