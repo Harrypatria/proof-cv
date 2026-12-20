@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/proof-cv-cognitive-hud.svg" alt="Proof CV - AI Agent Banner" width="100%" />
+</p>
+
 # Proof CV
 
 **Make every claim earn its place.** Evidence-first CV, résumé and application engineering for human readers, not AI-detector theatre.
