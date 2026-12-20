@@ -1,4 +1,16 @@
 <p align="center">
+  <video src="https://github.com/Harrypatria/proof-cv/raw/main/assets/proof-cv-demo.mp4" controls muted loop playsinline width="100%" poster="./assets/proof-cv-cognitive-hud.svg">
+    <img src="./assets/proof-cv-cognitive-hud.svg" alt="Proof CV - AI Agent Banner (video fallback)" width="100%" />
+  </video>
+</p>
+
+<p align="center">
+  <em>Watch Proof CV turn a generic CV bullet into a specific, source-linked sentence in under a minute.</em>
+  <br />
+  <a href="https://github.com/Harrypatria/proof-cv/raw/main/assets/proof-cv-demo.mp4">Download the demo (MP4, 23 MB)</a>
+</p>
+
+<p align="center">
   <img src="./assets/proof-cv-cognitive-hud.svg" alt="Proof CV - AI Agent Banner" width="100%" />
 </p>
 
