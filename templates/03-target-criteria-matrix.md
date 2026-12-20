@@ -9,12 +9,12 @@
 |---|---|---|---|---|---|
 | [Exact criterion] | [ ] | [ ] | [ ] | [supported / partial / missing] | [ ] |
 
-## Interpretation — keep separate from source wording
+## Interpretation, keep separate from source wording
 - [What the criterion may mean]
 - [Uncertainty to resolve]
 
 ## Eligibility and constraints
-- [Requirement] — [source] — [verified date] — [status]
+- [Requirement], [source], [verified date], [status]
 
 ## Decision
-- [Proceed / clarify / do not proceed] — rationale: [evidence, not optimism]
+- [Proceed / clarify / do not proceed], rationale: [evidence, not optimism]

@@ -1,4 +1,4 @@
-# 07 — Natural Voice Editor
+# 07, Natural Voice Editor
 
 ## Purpose
 

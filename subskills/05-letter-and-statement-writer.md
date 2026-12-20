@@ -1,4 +1,4 @@
-# 05 — Cover Letter, Personal Statement and Study/Research Plan Writer
+# 05, Cover Letter, Personal Statement and Study/Research Plan Writer
 
 ## Purpose
 

@@ -1,4 +1,4 @@
-# 08 — Fact and Evidence Verifier
+# 08, Fact and Evidence Verifier
 
 ## Purpose
 

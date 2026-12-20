@@ -1,4 +1,4 @@
-# Academic CV — adaptable structure
+# Academic CV, adaptable structure
 
 > Follow the institution, funder or discipline's required order and length. Do not imply a publication is accepted or peer-reviewed unless that status is confirmed.
 
@@ -9,10 +9,10 @@
 [Research interests, methods and contribution; cite evidence IDs in working draft.]
 
 ## Education
-- [Exact award] — [Institution], [date]; [grade and scale only if relevant]
+- [Exact award], [Institution], [date]; [grade and scale only if relevant]
 
 ## Academic and research appointments
-- [Role] — [Institution], [dates]; [scope and contribution]
+- [Role], [Institution], [dates]; [scope and contribution]
 
 ## Publications and outputs
 - [Full citation; status: published / accepted / under review / preprint / other]
@@ -24,7 +24,7 @@
 - [Course, level, activity, responsibility, dates]
 
 ## Methods, software and languages
-- [Method/tool] — [evidence-backed use]
+- [Method/tool], [evidence-backed use]
 
 ## Awards, service and professional activity
 - [Award/service, exact status, date]

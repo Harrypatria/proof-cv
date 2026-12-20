@@ -1,4 +1,4 @@
-# 09 — Cross-Document Consistency Auditor
+# 09, Cross-Document Consistency Auditor
 
 ## Purpose
 

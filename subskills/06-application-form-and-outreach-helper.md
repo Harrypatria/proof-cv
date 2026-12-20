@@ -1,4 +1,4 @@
-# 06 — Application Form and Outreach Helper
+# 06, Application Form and Outreach Helper
 
 ## Purpose
 

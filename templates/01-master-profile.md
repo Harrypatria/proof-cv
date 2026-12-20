@@ -1,4 +1,4 @@
-# Master profile — private working source
+# Master profile, private working source
 
 > Keep this file local. Do not commit personal contact details, identifiers, confidential employer data or private references.
 
@@ -13,7 +13,7 @@
 [Write a factual summary. Link each material claim to an evidence ID in the ledger.]
 
 ## Experience
-### [Organisation] — [Role] | [Dates]
+### [Organisation], [Role] | [Dates]
 - Scope and context: [ ]
 - Responsibilities actually held: [ ]
 - Evidence IDs: [ ]

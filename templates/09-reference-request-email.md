@@ -1,6 +1,6 @@
 # Reference request email
 
-**Subject:** Reference request — [role/programme] — [deadline]
+**Subject:** Reference request, [role/programme], [deadline]
 
 Dear [name],
 

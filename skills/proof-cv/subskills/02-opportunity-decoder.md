@@ -1,4 +1,4 @@
-# 02 — Opportunity and Selection-Criteria Decoder
+# 02, Opportunity and Selection-Criteria Decoder
 
 ## Purpose
 

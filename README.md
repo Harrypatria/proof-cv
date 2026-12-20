@@ -1,6 +1,6 @@
 # Proof CV
 
-**Make every claim earn its place.** Evidence-first CV, résumé and application engineering for human readers—not AI-detector theatre.
+**Make every claim earn its place.** Evidence-first CV, résumé and application engineering for human readers-not AI-detector theatre.
 
 [![Tests](https://github.com/Harrypatria/proof-cv/actions/workflows/tests.yml/badge.svg)](https://github.com/Harrypatria/proof-cv/actions/workflows/tests.yml)
 
@@ -12,21 +12,28 @@ Proof CV is a portable agent skill system for building credible career and acade
 
 The following browser-rendered example uses a **synthetic training scenario**. It is not a real applicant, employer or performance record. The values exist only to demonstrate how the skill and subskills work together.
 
-**Before** — generic wording with no evidence trail:
+**Before**, generic wording with no evidence trail:
 
 ![Before: generic CV bullet with vague ownership, method and outcome](docs/images/proof-cv-before.png)
 
-**After** — specific contribution, scope, outcome and evidence ID:
+**After**, specific contribution, scope, outcome and evidence ID:
 
 ![After: evidence-linked CV bullet with a source record](docs/images/proof-cv-after.png)
 
-**Annotated overview** — numbered callouts identify the missing proof and the evidence trail:
+**Annotated before-and-after**, red callouts mark the three weak spots the subskills surface, green callouts mark the specific gains that replace them:
 
-![Annotated before-and-after browser screenshot](docs/images/proof-cv-before-after-annotated.png)
+![Annotated before-and-after browser screenshot with red callouts on missing ownership, method and outcome in the Before card, and green callouts on specific scope and the linked evidence record in the After card](docs/images/proof-cv-before-after-annotated.png)
+
+What the annotation highlights:
+
+- **Red / Before Proof CV**, Subskill 07 flags *vague ownership*, *untestable method* and *unmeasured outcome*: the three failure modes Proof CV refuses to paper over with nicer adjectives.
+- **Green / After Proof CV**, Subskills 03, 04 and 08 together produce a sentence whose scope, numbers and time window a reader can check, backed by an evidence record (`PROJ-001`) a reviewer can request.
+
+The full side-by-side demo page is also available as a single screenshot: [docs/images/proof-cv-before-after.png](docs/images/proof-cv-before-after.png).
 
 [Open the worked example and claim audit](examples/case-studies/reporting-dashboard.md) · [View the HTML source used to render the screenshot](docs/demo/preview.html)
 
-### What changed—and why
+### What changed-and why
 
 | Before | After |
 |---|---|
@@ -149,14 +156,14 @@ Start with a template, then tailor it to the exact opportunity. Templates are sc
 
 More worked examples:
 
-- [Generic-to-evidence-linked CV bullet](examples/case-studies/reporting-dashboard.md) — before/after, source mapping and module trace.
-- [Evidence record example](examples/evidence-example.json) — structured example marked unverified.
-- [Evidence-gate demo](examples/draft-example.md) with [synthetic supported evidence](examples/evidence-supported-demo.json) — runnable traceability-gate example.
-- [Application plan example](examples/sample-application-plan.md) — staged application planning.
-- [Academic research profile](examples/case-studies/academic-research-profile.md) — accurate authorship, methods and output status.
-- [Career transition](examples/case-studies/career-transition.md) — present transferable evidence without inventing new job experience.
-- [Selection-criteria answer](examples/case-studies/selection-criteria-answer.md) — precise ownership language and a focused example.
-- [Application record fixture](examples/application-record-example.json) — schema-valid, fictional tracker record.
+- [Generic-to-evidence-linked CV bullet](examples/case-studies/reporting-dashboard.md), before/after, source mapping and module trace.
+- [Evidence record example](examples/evidence-example.json), structured example marked unverified.
+- [Evidence-gate demo](examples/draft-example.md) with [synthetic supported evidence](examples/evidence-supported-demo.json), runnable traceability-gate example.
+- [Application plan example](examples/sample-application-plan.md), staged application planning.
+- [Academic research profile](examples/case-studies/academic-research-profile.md), accurate authorship, methods and output status.
+- [Career transition](examples/case-studies/career-transition.md), present transferable evidence without inventing new job experience.
+- [Selection-criteria answer](examples/case-studies/selection-criteria-answer.md), precise ownership language and a focused example.
+- [Application record fixture](examples/application-record-example.json), schema-valid, fictional tracker record.
 
 ## Validation: do not trust a green check blindly
 

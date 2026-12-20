@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.1.0 — Proof CV
+## 2.1.0, Proof CV
 
 - Simplified the project and skill slug to `proof-cv`.
 - Added a portable Agent Plugins root manifest and schema validation, plus corrected Claude plugin skill-directory metadata.
@@ -11,7 +11,7 @@
 - Expanded Python CI to 3.10, 3.11 and 3.12; added installer smoke tests and negative-path tests.
 - Documented limits of trigger fixtures, semantic verification, ATS checks and marketplace compatibility.
 
-## 2.0.0 — Proof CV
+## 2.0.0, Proof CV
 
 - Renamed and repositioned the project around evidence-first CV/application quality.
 - Added portable skill package and specialist subskill references.

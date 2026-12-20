@@ -14,7 +14,7 @@ A fictional applicant describes a small reporting project. The demonstration evi
 | Personal contribution | Cleaned six source spreadsheets, standardised eight fields and built three dashboard views |
 | Outcome | Weekly consolidation changed from 90 to 35 minutes, according to a fictional team time log |
 | Confidence | `document-supported` **within this synthetic scenario only** |
-| Source | `DEMO-LOG-001` — fictional before/after time log |
+| Source | `DEMO-LOG-001`, fictional before/after time log |
 
 ## Before
 

@@ -1,4 +1,4 @@
-# 12 — ATS and Document Readability Test
+# 12, ATS and Document Readability Test
 
 ## Purpose
 

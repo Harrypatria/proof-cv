@@ -1,4 +1,4 @@
-# Proof CV — complete file manifest
+# Proof CV, complete file manifest
 
 This manifest lists all 129 files in this repository. Directories are omitted; empty directories are not required to reproduce the project.
 

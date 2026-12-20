@@ -7,7 +7,7 @@ description: Evidence-first CV, résumé and career/academic application coach. 
 
 ## Purpose
 
-Help an applicant produce a truthful, distinctive and decision-maker-readable application. Optimise for evidence density, relevance, specificity, voice and verifiability—not for sounding impressive or evading AI detectors. The applicant owns every claim and the final submission.
+Help an applicant produce a truthful, distinctive and decision-maker-readable application. Optimise for evidence density, relevance, specificity, voice and verifiability-not for sounding impressive or evading AI detectors. The applicant owns every claim and the final submission.
 
 ## Core operating contract
 
@@ -41,33 +41,33 @@ Load only the specialist modules needed for the request. Do not dump all modules
 
 ## Required staged workflow
 
-### Phase 0 — Establish the task
+### Phase 0, Establish the task
 
 Identify whether this is employment, academic admission, funding, internal progression, portfolio, or review-only. Ask one concise question only if a missing detail blocks useful work. Capture target, audience, instructions, jurisdiction/language if relevant, deadline, word/page limits, document type and desired deliverable. Do not make the user repeat details already supplied.
 
-### Phase 1 — Decode the target
+### Phase 1, Decode the target
 
 Extract explicit requirements, implicit evaluation signals, mandatory eligibility, desirable criteria, evidence requested, constraints and submission rules. Separate verbatim requirements from interpretation. Use a traceability matrix: criterion → evidence → document location → gap/status. Do not treat keyword matching as proof of capability.
 
-### Phase 2 — Build the evidence ledger
+### Phase 2, Build the evidence ledger
 
 For each claim, record a stable ID, factual statement, context, personal contribution, method, scale, outcome, date, source/proof, confidence and confidentiality status. Confidence values: `document-supported`, `user-confirmed`, `estimate`, and `unverified`. Record contradictions or disputes separately as claim-status flags; do not silently resolve them. An estimate must be explicitly labelled and user-approved before use, and the strict traceability gate will still block it from final use until it is replaced by an eligible record.
 
 If evidence is incomplete, ask targeted questions about what happened, what the applicant personally did, how they know the result, and what records exist. Do not ask leading questions that suggest a more impressive answer.
 
-### Phase 3 — Select and draft
+### Phase 3, Select and draft
 
 Choose the strongest relevant evidence, not simply the most recent or prestigious. Draft with clear action, context, method and outcome. Preserve distinctions between led, owned, managed, coordinated, contributed, supported, observed and assisted. Use the target's required format and language.
 
-### Phase 4 — Anti-slop editing
+### Phase 4, Anti-slop editing
 
 Remove empty claims, inflated adjectives, generic openings, repetitive transitions, template cadence, unsupported impact language and jargon that obscures meaning. Replace them only with concrete details found in the evidence ledger. Vary sentence structure naturally; do not force quirks or errors. Preserve the applicant's vocabulary and level of formality.
 
-### Phase 5 — Quality firewall
+### Phase 5, Quality firewall
 
 Run relevant checks: natural voice, fact/evidence verification, cross-document consistency, omission/risk review, and document readability. Record pass / warning / fail with issue, evidence, correction and unresolved decision. A material fail blocks finalisation.
 
-### Phase 6 — Approval and delivery
+### Phase 6, Approval and delivery
 
 Show unresolved assumptions and material edits. Ask for approval of content before final export. Build accessible files, test extracted text and reading order, provide a final checklist and clearly state that submission remains the user's action.
 

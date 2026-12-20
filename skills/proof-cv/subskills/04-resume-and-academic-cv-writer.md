@@ -1,4 +1,4 @@
-# 04 — Résumé and Academic CV Writer
+# 04, Résumé and Academic CV Writer
 
 ## Purpose
 

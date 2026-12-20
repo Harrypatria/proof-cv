@@ -3,7 +3,7 @@
 **Target:** [role]  
 **Evidence ledger:** [file/path]
 
-## Role: [Title] — [Organisation] | [Dates]
+## Role: [Title], [Organisation] | [Dates]
 
 - [Action + object + context + method + defensible outcome] `[EVIDENCE:EXP-001]`
 - [Action + object + context + method + defensible outcome] `[EVIDENCE:PROJ-002]`

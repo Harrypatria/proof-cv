@@ -51,7 +51,7 @@ def main():
             if kind=="h1": story.append(Paragraph(safe,styles["Title"]))
             elif kind=="h2": story.append(Paragraph(safe,styles["Heading2"]))
             elif kind=="h3": story.append(Paragraph(safe,styles["Heading3"]))
-            elif kind in ("bullet","number"): story.append(Paragraph(("• " if kind=="bullet" else "– ")+safe,styles["BodyCustom"]))
+            elif kind in ("bullet","number"): story.append(Paragraph(("• " if kind=="bullet" else "- ")+safe,styles["BodyCustom"]))
             else: story.append(Paragraph(safe,styles["BodyCustom"]))
         SimpleDocTemplate(str(pdf_path),pagesize=A4,rightMargin=18*mm,leftMargin=18*mm,topMargin=16*mm,bottomMargin=16*mm).build(story)
     except ImportError:

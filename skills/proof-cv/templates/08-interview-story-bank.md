@@ -13,5 +13,5 @@ Use STAR, CAR or a research narrative where it fits. Do not force every answer i
 - Likely follow-up question: [ ]
 - Confidentiality check: [ ]
 
-## 60–90 second answer
+## 60-90 second answer
 [Draft in spoken language. Do not memorise a script so rigidly that it stops sounding natural.]

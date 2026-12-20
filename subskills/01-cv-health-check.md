@@ -1,4 +1,4 @@
-# 01 — CV / Résumé Health Check
+# 01, CV / Résumé Health Check
 
 ## Purpose
 
