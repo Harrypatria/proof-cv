@@ -1,6 +1,6 @@
 {
   "name": "proof-cv",
-  "version": "2.1.2",
+  "version": "2.1.3",
   "description": "Evidence-first CV, résumé and career/academic application skill. Traceable claims, natural voice, factual QA and human approval.",
   "author": {
     "name": "Harrypatria",
@@ -8,5 +8,6 @@
   },
   "repository": "https://github.com/Harrypatria/proof-cv",
   "license": "MIT",
-  "skills": ["./skills/proof-cv"]
+  "skills": ["./skills/proof-cv"],
+  "commands": ["./commands"]
 }
