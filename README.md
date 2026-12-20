@@ -2,8 +2,6 @@
   <img src="./assets/proof-cv-cognitive-hud.svg" alt="Proof CV - AI Agent Banner" width="100%" />
 </p>
 
-# Proof CV
-
 **Make every claim earn its place.** Evidence-first CV, résumé and application engineering for human readers, not AI-detector theatre.
 
 📦 **On npm:** [`npm install proof-cv`](https://www.npmjs.com/package/proof-cv) · 📚 **Docs and demo:** [the annotated worked example below](#see-the-difference) · ⭐ **If this is useful, star the repo** so others can find it.
