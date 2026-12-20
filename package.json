@@ -53,7 +53,8 @@
   "scripts": {
     "test": "python -m pytest tests -q",
     "install-skill": "bash setup.sh",
-    "install-skill:win": "powershell -ExecutionPolicy Bypass -File setup.ps1"
+    "install-skill:win": "powershell -ExecutionPolicy Bypass -File setup.ps1",
+    "prepack": "node -e \"const fs=require('fs');if(!fs.existsSync('SKILL.md'))throw new Error('SKILL.md missing from package root');console.log('prepack: SKILL.md present')\""
   },
   "engines": {
     "node": ">=18"
