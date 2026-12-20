@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/proof-cv-demo1.webm" alt="Proof CV demo: turning a generic CV bullet into a specific, source-linked sentence" width="100%" />
+  <img src="./assets/proof-cv-demo.webp" alt="Proof CV demo: turning a generic CV bullet into a specific, source-linked sentence" width="100%" />
 </p>
 
 **Make every claim earn its place.** Evidence-first CV, résumé and application engineering for human readers, not AI-detector theatre.
