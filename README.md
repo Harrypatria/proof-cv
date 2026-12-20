@@ -3,6 +3,14 @@
 **Make every claim earn its place.** Evidence-first CV, résumé and application engineering for human readers-not AI-detector theatre.
 
 [![Tests](https://github.com/Harrypatria/proof-cv/actions/workflows/tests.yml/badge.svg)](https://github.com/Harrypatria/proof-cv/actions/workflows/tests.yml)
+[![npm version](https://img.shields.io/npm/v/proof-cv.svg?logo=npm&label=npm)](https://www.npmjs.com/package/proof-cv)
+[![npm downloads](https://img.shields.io/npm/dm/proof-cv.svg?logo=npm)](https://www.npmjs.com/package/proof-cv)
+[![GitHub release](https://img.shields.io/github/v/release/Harrypatria/proof-cv?logo=github)](https://github.com/Harrypatria/proof-cv/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue?logo=python&logoColor=white)](pyproject.toml)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Last commit](https://img.shields.io/github/last-commit/Harrypatria/proof-cv?logo=git)](https://github.com/Harrypatria/proof-cv/commits/main)
+[![Repo size](https://img.shields.io/github/repo-size/Harrypatria/proof-cv)](https://github.com/Harrypatria/proof-cv)
 
 Proof CV is a portable agent skill system for building credible career and academic applications. It helps turn real experience into specific, traceable writing, then checks factual consistency, document readability and unresolved risks. It does not invent achievements, promise ATS success or claim to make AI-written text undetectable.
 

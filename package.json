@@ -1,0 +1,61 @@
+{
+  "name": "proof-cv",
+  "version": "2.1.0",
+  "description": "Evidence-first CV, resume and application quality skill system. Portable agent skill that turns real experience into specific, traceable writing with factual verification, document readability checks and no AI-detector theatre.",
+  "keywords": [
+    "cv",
+    "resume",
+    "application",
+    "cover-letter",
+    "evidence-based",
+    "agent-skill",
+    "claude",
+    "ai-writing",
+    "ats",
+    "career"
+  ],
+  "homepage": "https://github.com/Harrypatria/proof-cv#readme",
+  "bugs": {
+    "url": "https://github.com/Harrypatria/proof-cv/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harrypatria/proof-cv.git"
+  },
+  "license": "MIT",
+  "author": "Harrypatria",
+  "files": [
+    "SKILL.md",
+    "AGENTS.md",
+    "GEMINI.md",
+    "MANIFEST.md",
+    "GLOBAL-ADAPTATION.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md",
+    "plugin.json",
+    "gemini-extension.json",
+    "pyproject.toml",
+    "setup.sh",
+    "setup.ps1",
+    "subskills/",
+    "skills/",
+    "templates/",
+    "schemas/",
+    "examples/",
+    "docs/",
+    "scripts/",
+    ".claude-plugin/",
+    ".codex-plugin/",
+    ".cursor-plugin/",
+    ".opencode/"
+  ],
+  "scripts": {
+    "test": "python -m pytest tests -q",
+    "install-skill": "bash setup.sh",
+    "install-skill:win": "powershell -ExecutionPolicy Bypass -File setup.ps1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
