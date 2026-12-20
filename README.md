@@ -171,20 +171,22 @@ Each subskill is directly callable as a slash command from any Claude harness th
 
 | # | Slash command | What it produces |
 |---:|---|---|
-| 01 | `/proof-cv:cv-health-check` | Diagnostic report and prioritised fixes |
-| 02 | `/proof-cv:opportunity-decoder` | Requirements and criteria-to-evidence matrix |
-| 03 | `/proof-cv:evidence-finder` | Evidence ledger and targeted follow-up questions |
-| 04 | `/proof-cv:resume-writer` | Targeted, evidence-linked CV or academic CV |
-| 05 | `/proof-cv:letter-writer` | Role or programme-specific cover letter or statement |
-| 06 | `/proof-cv:application-helper` | Form answers and outreach drafts |
-| 07 | `/proof-cv:natural-voice` | Specific, credible prose without generic filler |
-| 08 | `/proof-cv:fact-verifier` | Claim audit with confidence labels |
-| 09 | `/proof-cv:consistency-audit` | Discrepancy report across application documents |
-| 10 | `/proof-cv:risk-review` | Evidence gaps and risk register |
-| 11 | `/proof-cv:document-builder` | Approved DOCX or PDF files |
-| 12 | `/proof-cv:ats-readability` | Text extraction and structure report |
-| 13 | `/proof-cv:interview-practice` | Evidence-backed answer bank and mock interview |
-| 14 | `/proof-cv:tracker` | Application status tracking and offer comparison |
+| 01 | `/proof-cv:proof-cv-cv-health-check` | Diagnostic report and prioritised fixes |
+| 02 | `/proof-cv:proof-cv-opportunity-decoder` | Requirements and criteria-to-evidence matrix |
+| 03 | `/proof-cv:proof-cv-evidence-finder` | Evidence ledger and targeted follow-up questions |
+| 04 | `/proof-cv:proof-cv-resume-writer` | Targeted, evidence-linked CV or academic CV |
+| 05 | `/proof-cv:proof-cv-letter-writer` | Role or programme-specific cover letter or statement |
+| 06 | `/proof-cv:proof-cv-application-helper` | Form answers and outreach drafts |
+| 07 | `/proof-cv:proof-cv-natural-voice` | Specific, credible prose without generic filler |
+| 08 | `/proof-cv:proof-cv-fact-verifier` | Claim audit with confidence labels |
+| 09 | `/proof-cv:proof-cv-consistency-audit` | Discrepancy report across application documents |
+| 10 | `/proof-cv:proof-cv-risk-review` | Evidence gaps and risk register |
+| 11 | `/proof-cv:proof-cv-document-builder` | Approved DOCX or PDF files |
+| 12 | `/proof-cv:proof-cv-ats-readability` | Text extraction and structure report |
+| 13 | `/proof-cv:proof-cv-interview-practice` | Evidence-backed answer bank and mock interview |
+| 14 | `/proof-cv:proof-cv-tracker` | Application status tracking and offer comparison |
+
+The `proof-cv-` prefix on every command means typing `proof-cv` in the slash menu surfaces the whole family at once, so you can scan the list and pick a subskill by name without remembering the plugin's namespace.
 
 The full workflow is still available as `/proof-cv:proof-cv`, which chains the subskills end-to-end from a blank start. Call individual subskills when you already know which stage you are in; call the main workflow when you want it to route for you.
 
