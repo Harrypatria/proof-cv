@@ -1,13 +1,11 @@
 <p align="center">
-  <a href="https://github.com/Harrypatria/proof-cv/releases/download/v2.1.2/proof-cv-demo.mp4" title="Click to watch the Proof CV demo (MP4, 23 MB)">
-    <img src="./assets/proof-cv-cognitive-hud.svg" alt="Proof CV - click to watch the demo video" width="100%" />
-  </a>
+  <img src="./assets/proof-cv-demo.webp" alt="Proof CV demo: turning a generic CV bullet into a specific, source-linked sentence" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Harrypatria/proof-cv/releases/download/v2.1.2/proof-cv-demo.mp4"><strong>▶ Watch the demo</strong></a>
+  <em>Proof CV turning a generic CV bullet into a specific, source-linked sentence.</em>
   &nbsp;·&nbsp;
-  <em>See Proof CV turn a generic CV bullet into a specific, source-linked sentence in under a minute.</em>
+  <a href="https://github.com/Harrypatria/proof-cv/releases/download/v2.1.2/proof-cv-demo.mp4">Watch the full-quality MP4 (23 MB)</a>
 </p>
 
 **Make every claim earn its place.** Evidence-first CV, résumé and application engineering for human readers, not AI-detector theatre.
