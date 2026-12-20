@@ -1,6 +1,8 @@
 # Proof CV
 
-**Make every claim earn its place.** Evidence-first CV, résumé and application engineering for human readers-not AI-detector theatre.
+**Make every claim earn its place.** Evidence-first CV, résumé and application engineering for human readers, not AI-detector theatre.
+
+📦 **On npm:** [`npm install proof-cv`](https://www.npmjs.com/package/proof-cv) · 📚 **Docs and demo:** [the annotated worked example below](#see-the-difference) · ⭐ **If this is useful, star the repo** so others can find it.
 
 [![Tests](https://github.com/Harrypatria/proof-cv/actions/workflows/tests.yml/badge.svg)](https://github.com/Harrypatria/proof-cv/actions/workflows/tests.yml)
 [![npm version](https://img.shields.io/npm/v/proof-cv.svg?logo=npm&label=npm)](https://www.npmjs.com/package/proof-cv)
@@ -15,6 +17,17 @@
 Proof CV is a portable agent skill system for building credible career and academic applications. It helps turn real experience into specific, traceable writing, then checks factual consistency, document readability and unresolved risks. It does not invent achievements, promise ATS success or claim to make AI-written text undetectable.
 
 > **If you have ever looked at a polished CV bullet and thought “that could describe anyone”, start here.** Proof CV asks what actually happened, what you personally did, what changed, and what evidence supports the sentence.
+
+## Contents
+
+- [See the difference](#see-the-difference), the annotated before-and-after
+- [Why Proof CV](#why-proof-cv)
+- [Quick start](#quick-start), install from npm or source
+- [The workflow](#the-workflow) and the [14 specialist subskills](#14-specialist-subskills)
+- [Templates and examples](#templates-and-examples)
+- [Validation](#validation-do-not-trust-a-green-check-blindly)
+- [Agent harnesses](#agent-harnesses) (Claude, Codex, Cursor, Gemini, OpenCode)
+- [Privacy and safety](#privacy-and-safety) · [Contributing](#contributing) · [License](#license-and-attribution)
 
 ## See the difference
 
@@ -33,7 +46,7 @@ The full side-by-side demo page is also available as a single screenshot: [docs/
 
 [Open the worked example and claim audit](examples/case-studies/reporting-dashboard.md) · [View the HTML source used to render the screenshot](docs/demo/preview.html)
 
-### What changed-and why
+### What changed, and why
 
 | Before | After |
 |---|---|
@@ -60,7 +73,21 @@ Most application generators optimise for polished-sounding prose. Proof CV optim
 
 ## Quick start
 
-### Install in the current project
+### Option A, install from npm (fastest)
+
+```bash
+npm install proof-cv
+```
+
+The package ships the skill files (`SKILL.md`, 14 subskills, 12 templates, schemas, examples, docs, and the portable plugin manifests under `.claude-plugin/`, `.codex-plugin/`, `.cursor-plugin/`, `.opencode/`). Point your agent's skill loader at `node_modules/proof-cv/SKILL.md`, or copy the folder into your project's own skill location.
+
+Smoke test:
+
+```bash
+node -e "console.log(require.resolve('proof-cv/SKILL.md'))"
+```
+
+### Option B, install from source with the setup script
 
 ```bash
 git clone https://github.com/Harrypatria/proof-cv.git
