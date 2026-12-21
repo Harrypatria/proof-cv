@@ -56,6 +56,10 @@ The full side-by-side demo page is also available as a single screenshot: [docs/
 
 [Open the worked example and claim audit](examples/case-studies/reporting-dashboard.md) · [View the HTML source used to render the screenshot](docs/demo/preview.html)
 
+<p align="center">
+  <img src="assets/schematicdiagram.png" alt="Proof CV pipeline schematic" width="1200">
+</p>
+
 ### What changed, and why
 
 | Before | After |
