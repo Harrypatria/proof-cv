@@ -1,6 +1,6 @@
 {
   "name": "proof-cv",
-  "version": "2.1.5",
+  "version": "2.1.6",
   "description": "Evidence-first CV, resume and application quality skill system. Portable agent skill that turns real experience into specific, traceable writing with factual verification, document readability checks and no AI-detector theatre.",
   "keywords": [
     "cv",
@@ -49,7 +49,8 @@
     ".codex-plugin/",
     ".cursor-plugin/",
     ".opencode/",
-    "assets/proof-cv-cognitive-hud.svg"
+    "assets/proofcv_banner.jpeg",
+    "assets/proofcv_pipeline2.jpeg"
   ],
   "scripts": {
     "test": "python -m pytest tests -q",
