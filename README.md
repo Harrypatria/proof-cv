@@ -28,152 +28,30 @@
 
 </div>
 
-Proof CV is a portable agent skill system for building credible career and academic applications. It helps turn real experience into specific, traceable writing, then checks factual consistency, document readability and unresolved risks. It does not invent achievements, promise ATS success or claim to make AI-written text undetectable.
+## TL;DR
 
-> **If you have ever looked at a polished CV bullet and thought “that could describe anyone”, start here.** Proof CV asks what actually happened, what you personally did, what changed, and what evidence supports the sentence.
-
-## Contents
-
-- [See the difference](#see-the-difference), the annotated before-and-after
-- [Why Proof CV](#why-proof-cv)
-- [Quick start](#quick-start), install from npm or source
-- [The workflow](#the-workflow) and the [14 specialist subskills](#14-specialist-subskills)
-- [Templates and examples](#templates-and-examples)
-- [Validation](#validation-do-not-trust-a-green-check-blindly)
-- [Agent harnesses](#agent-harnesses) (Claude, Codex, Cursor, Gemini, OpenCode)
-- [Privacy and safety](#privacy-and-safety) · [Contributing](#contributing) · [License](#license-and-attribution)
-
-## See the difference
-
-The following browser-rendered example uses a **synthetic training scenario**. It is not a real applicant, employer or performance record. The values exist only to demonstrate how the skill and subskills work together.
-
-**Before-and-after the agent skill**, red callouts mark the three weak spots the subskills surface, green callouts mark the specific gains that replace them:
-
-![Annotated before-and-after browser screenshot with red callouts on missing ownership, method and outcome in the Before card, and green callouts on specific scope and the linked evidence record in the After card](docs/images/proof-cv-before-after-annotated.png)
-
-What the annotation highlights:
-
-- **Red / Before Proof CV**, Subskill 07 flags *vague ownership*, *untestable method* and *unmeasured outcome*: the three failure modes Proof CV refuses to paper over with nicer adjectives.
-- **Green / After Proof CV**, Subskills 03, 04 and 08 together produce a sentence whose scope, numbers and time window a reader can check, backed by an evidence record (`PROJ-001`) a reviewer can request.
-
-The full side-by-side demo page is also available as a single screenshot: [docs/images/proof-cv-before-after.png](docs/images/proof-cv-before-after.png).
-
-[Open the worked example and claim audit](examples/case-studies/reporting-dashboard.md) · [View the HTML source used to render the screenshot](docs/demo/preview.html)
-
-<p align="center">
-  <img src="assets/schematicdiagram.png" alt="Proof CV pipeline schematic" width="1200">
-</p>
-
-### What changed, and why
-
-| Before | After |
-|---|---|
-| “Results-driven professional who leveraged innovative data solutions to streamline operations and drive efficiency.” | “Built three dashboard views for a four-person operations team, consolidating six weekly spreadsheets and reducing report preparation from 90 to 35 minutes, according to the team's 2025 time log.” |
-| Generic adjectives; no scope, action or measurable outcome. | Specific output, context, method and an explicitly identified source. |
-| No traceable evidence. | `[EVIDENCE:PROJ-001]` links the sentence to a structured record. |
-
-The stronger sentence is only justified because the synthetic example supplies those details. If a real applicant cannot verify a number, the number must be qualified, removed or left out. A better sentence is not permission to invent a better story.
-
-## Why Proof CV
-
-Most application generators optimise for polished-sounding prose. Proof CV optimises for **proof**: the context, the applicant's actual contribution, the method, the outcome and the source. It separates drafting from verification and final approval.
-
-### Operating safeguards
-
-- No invented employers, degrees, dates, metrics, responsibilities, publications, awards or eligibility.
-- Material claims should map to an evidence record or remain explicitly unresolved.
-- “Led”, “owned”, “managed”, “coordinated”, “contributed” and “supported” are not interchangeable.
-- Estimates are labelled; unverified and disputed claims are not silently upgraded.
-- No AI-detector evasion, fake quirks or deliberate errors.
-- ATS checks test text extraction and structure only; they do not predict ranking or selection.
-- No application is submitted, sent, signed or accepted by the agent.
-- Global by default: local CV conventions, grading systems, legal rules and immigration requirements must be checked against current primary sources.
-
-## Quick start
-
-### Option A1, add as a Claude Code marketplace (in-app)
-
-In Claude Code, open **Settings -> Plugins -> Add marketplace** and paste:
-
-```
-https://github.com/Harrypatria/proof-cv
-```
-
-Claude Code reads [.claude-plugin/marketplace.json](.claude-plugin/marketplace.json), lists `proof-cv` as the available plugin and installs it on confirmation.
-
-### Option A, install from npm (fastest)
+Proof CV turns real experience into specific, traceable writing, then checks it. **No invented achievements, no ATS promises, no AI-detector theatre.** 15 slash commands, one safety contract.
 
 ```bash
 npm install proof-cv
 ```
 
-The package ships the skill files (`SKILL.md`, 14 subskills, 12 templates, schemas, examples, docs, and the portable plugin manifests under `.claude-plugin/`, `.codex-plugin/`, `.cursor-plugin/`, `.opencode/`). Point your agent's skill loader at `node_modules/proof-cv/SKILL.md`, or copy the folder into your project's own skill location.
+Add to Claude Code: **Settings -> Plugins -> Add marketplace** -> paste `https://github.com/Harrypatria/proof-cv`, then type `/proof-cv:` in any chat.
 
-Smoke test:
+> Click any section below to expand. The top of this page is the whole pitch; the rest is reference material you only need when you need it.
 
-```bash
-node -e "console.log(require.resolve('proof-cv/SKILL.md'))"
-```
+---
 
-### Option B, install from source with the setup script
+## Slash commands at a glance
 
-```bash
-git clone https://github.com/Harrypatria/proof-cv.git
-cd proof-cv
-./setup.sh
-```
+Type `/proof-cv:` in Claude and the whole family appears:
 
-On Windows PowerShell:
+`health-check` · `opportunity-decoder` · `evidence-finder` · `resume-writer` · `letter-writer` · `application-helper` · `natural-voice` · `fact-verifier` · `consistency-audit` · `risk-review` · `document-builder` · `ats-readability` · `interview-practice` · `tracker`
 
-```powershell
-./setup.ps1
-```
+End-to-end: `/proof-cv:proof-cv`.
 
-The installer places the skill in `.agents/skills/proof-cv/` and `.claude/skills/proof-cv/`. In the source repository it uses relative symlinks; for another project it copies the portable skill. It is idempotent for an unchanged installation and refuses to overwrite a different existing skill or user-owned `AGENTS.md` / `GEMINI.md` files.
-
-### Install into another project
-
-```bash
-bash /path/to/proof-cv/setup.sh --target /path/to/your-project
-```
-
-### Use it with an agent
-
-See [agent-specific installation and validation steps](docs/INSTALLATION.md). Ask naturally, for example:
-
-- “Review this CV against the attached job description. Identify unsupported claims before rewriting anything.”
-- “Help me build an evidence ledger for this academic CV. Ask only for missing details.”
-- “Rewrite these experience bullets without exaggerating my role or inventing metrics.”
-- “Check consistency between my CV, cover letter and application answers.”
-- “Prepare interview stories from my verified evidence and flag gaps.”
-
-The master skill routes to the relevant specialist module instead of loading all modules at once.
-
-## The workflow
-
-```text
-INTAKE
-  ↓
-TARGET DECODING ──→ criteria / eligibility / instructions
-  ↓
-EVIDENCE LEDGER ──→ source IDs / confidence / confidentiality
-  ↓
-DRAFTING ──→ CV / résumé / letter / statement / answers
-  ↓
-NATURAL-VOICE EDIT ──→ specificity without factual inflation
-  ↓
-QUALITY FIREWALL ──→ fact / consistency / risk / readability checks
-  ↓
-HUMAN APPROVAL ──→ unresolved assumptions and final content review
-  ↓
-DOCUMENT BUILD + EXTRACTION QA
-  ↓
-HANDOFF ──→ applicant submits
-```
-
-## 14 specialist subskills
-
-Each subskill is directly callable as a slash command from any Claude harness that installs this plugin. Type `/` and the plugin prefix to see them in the menu:
+<details>
+<summary><strong>What each command produces</strong></summary>
 
 | # | Slash command | What it produces |
 |---:|---|---|
@@ -192,13 +70,166 @@ Each subskill is directly callable as a slash command from any Claude harness th
 | 13 | `/proof-cv:interview-practice` | Evidence-backed answer bank and mock interview |
 | 14 | `/proof-cv:tracker` | Application status tracking and offer comparison |
 
-The `proof-cv-` prefix on every command means typing `proof-cv` in the slash menu surfaces the whole family at once, so you can scan the list and pick a subskill by name without remembering the plugin's namespace.
+Call individual subskills when you already know which stage you are in; call the main workflow `/proof-cv:proof-cv` when you want it to route for you.
 
-The full workflow is still available as `/proof-cv:proof-cv`, which chains the subskills end-to-end from a blank start. Call individual subskills when you already know which stage you are in; call the main workflow when you want it to route for you.
+</details>
 
-## Templates and examples
+<details>
+<summary><strong>How to ask naturally (sample prompts)</strong></summary>
 
-Start with a template, then tailor it to the exact opportunity. Templates are scaffolds, not evidence.
+- "Review this CV against the attached job description. Identify unsupported claims before rewriting anything."
+- "Help me build an evidence ledger for this academic CV. Ask only for missing details."
+- "Rewrite these experience bullets without exaggerating my role or inventing metrics."
+- "Check consistency between my CV, cover letter and application answers."
+- "Prepare interview stories from my verified evidence and flag gaps."
+
+The master skill routes to the relevant specialist module instead of loading all modules at once.
+
+</details>
+
+---
+
+## Install
+
+<details>
+<summary><strong>Option A - Claude Code marketplace (in-app, one click)</strong></summary>
+
+In Claude Code, open **Settings -> Plugins -> Add marketplace** and paste:
+
+```
+https://github.com/Harrypatria/proof-cv
+```
+
+Claude Code reads [.claude-plugin/marketplace.json](.claude-plugin/marketplace.json), lists `proof-cv` as the available plugin, and installs it on confirmation. Type `/proof-cv:` in any chat to see all 15 commands.
+
+</details>
+
+<details>
+<summary><strong>Option B - npm (fastest from any agent)</strong></summary>
+
+```bash
+npm install proof-cv
+```
+
+The package ships the skill files (`SKILL.md`, 14 subskills, 12 templates, schemas, examples, docs, and the portable plugin manifests under `.claude-plugin/`, `.codex-plugin/`, `.cursor-plugin/`, `.opencode/`). Point your agent's skill loader at `node_modules/proof-cv/SKILL.md`, or copy the folder into your project's own skill location.
+
+Smoke test:
+
+```bash
+node -e "console.log(require.resolve('proof-cv/SKILL.md'))"
+```
+
+</details>
+
+<details>
+<summary><strong>Option C - clone and run the installer</strong></summary>
+
+```bash
+git clone https://github.com/Harrypatria/proof-cv.git
+cd proof-cv
+./setup.sh
+```
+
+On Windows PowerShell:
+
+```powershell
+./setup.ps1
+```
+
+The installer places the skill in `.agents/skills/proof-cv/` and `.claude/skills/proof-cv/`. In the source repository it uses relative symlinks; for another project it copies the portable skill. Idempotent for an unchanged installation, refuses to overwrite a different existing skill or user-owned `AGENTS.md` / `GEMINI.md` files.
+
+Install into another project:
+
+```bash
+bash /path/to/proof-cv/setup.sh --target /path/to/your-project
+```
+
+</details>
+
+---
+
+## See the difference
+
+The following example uses a **synthetic training scenario**. It is not a real applicant, employer or performance record. The values exist only to demonstrate how the skill and subskills work together.
+
+![Annotated before-and-after browser screenshot with red callouts on missing ownership, method and outcome in the Before card, and green callouts on specific scope and the linked evidence record in the After card](docs/images/proof-cv-before-after-annotated.png)
+
+<details>
+<summary><strong>What the annotation highlights</strong></summary>
+
+- **Red / Before Proof CV**, Subskill 07 flags *vague ownership*, *untestable method* and *unmeasured outcome*: the three failure modes Proof CV refuses to paper over with nicer adjectives.
+- **Green / After Proof CV**, Subskills 03, 04 and 08 together produce a sentence whose scope, numbers and time window a reader can check, backed by an evidence record (`PROJ-001`) a reviewer can request.
+
+Full side-by-side screenshot: [docs/images/proof-cv-before-after.png](docs/images/proof-cv-before-after.png) · [open the worked example and claim audit](examples/case-studies/reporting-dashboard.md) · [view the HTML source used to render the screenshot](docs/demo/preview.html).
+
+</details>
+
+<details>
+<summary><strong>Side-by-side: what changed and why</strong></summary>
+
+| Before | After |
+|---|---|
+| "Results-driven professional who leveraged innovative data solutions to streamline operations and drive efficiency." | "Built three dashboard views for a four-person operations team, consolidating six weekly spreadsheets and reducing report preparation from 90 to 35 minutes, according to the team's 2025 time log." |
+| Generic adjectives; no scope, action or measurable outcome. | Specific output, context, method and an explicitly identified source. |
+| No traceable evidence. | `[EVIDENCE:PROJ-001]` links the sentence to a structured record. |
+
+The stronger sentence is only justified because the synthetic example supplies those details. If a real applicant cannot verify a number, the number must be qualified, removed or left out. A better sentence is not permission to invent a better story.
+
+</details>
+
+---
+
+## Under the hood
+
+<details>
+<summary><strong>The pipeline (text diagram)</strong></summary>
+
+```text
+INTAKE
+  |
+  v
+TARGET DECODING --> criteria / eligibility / instructions
+  |
+  v
+EVIDENCE LEDGER --> source IDs / confidence / confidentiality
+  |
+  v
+DRAFTING --> CV / resume / letter / statement / answers
+  |
+  v
+NATURAL-VOICE EDIT --> specificity without factual inflation
+  |
+  v
+QUALITY FIREWALL --> fact / consistency / risk / readability checks
+  |
+  v
+HUMAN APPROVAL --> unresolved assumptions and final content review
+  |
+  v
+DOCUMENT BUILD + EXTRACTION QA
+  |
+  v
+HANDOFF --> applicant submits
+```
+
+</details>
+
+<details>
+<summary><strong>Operating safeguards (what Proof CV will not do)</strong></summary>
+
+- No invented employers, degrees, dates, metrics, responsibilities, publications, awards or eligibility.
+- Material claims should map to an evidence record or remain explicitly unresolved.
+- "Led", "owned", "managed", "coordinated", "contributed" and "supported" are not interchangeable.
+- Estimates are labelled; unverified and disputed claims are not silently upgraded.
+- No AI-detector evasion, fake quirks or deliberate errors.
+- ATS checks test text extraction and structure only; they do not predict ranking or selection.
+- No application is submitted, sent, signed or accepted by the agent.
+- Global by default: local CV conventions, grading systems, legal rules and immigration requirements must be checked against current primary sources.
+
+</details>
+
+<details>
+<summary><strong>Templates (12 reusable scaffolds)</strong></summary>
 
 | Template | Purpose |
 |---|---|
@@ -215,7 +246,12 @@ Start with a template, then tailor it to the exact opportunity. Templates are sc
 | [Offer comparison](templates/11-offer-comparison.md) | Compare written offer terms |
 | [Evidence gap log](templates/12-evidence-gap-log.md) | Blockers, uncertainties and next actions |
 
-More worked examples:
+Templates are scaffolds, not evidence.
+
+</details>
+
+<details>
+<summary><strong>Worked examples</strong></summary>
 
 - [Generic-to-evidence-linked CV bullet](examples/case-studies/reporting-dashboard.md), before/after, source mapping and module trace.
 - [Evidence record example](examples/evidence-example.json), structured example marked unverified.
@@ -226,9 +262,12 @@ More worked examples:
 - [Selection-criteria answer](examples/case-studies/selection-criteria-answer.md), precise ownership language and a focused example.
 - [Application record fixture](examples/application-record-example.json), schema-valid, fictional tracker record.
 
-## Validation: do not trust a green check blindly
+</details>
 
-Run the local checks:
+<details>
+<summary><strong>Validation: do not trust a green check blindly</strong></summary>
+
+Local checks:
 
 ```bash
 python scripts/eval_triggers.py
@@ -236,15 +275,15 @@ python scripts/validate_repo.py
 pytest -q
 ```
 
-For draft traceability, add evidence markers to claim bullets and run the fail-closed gate:
+Traceability gate for drafts:
 
 ```bash
 python scripts/claim_gate.py examples/draft-example.md --evidence examples/evidence-supported-demo.json --json claim-report.json
 ```
 
-A passing traceability gate means that every non-empty bullet or numbered list item reference known records with an allowed confidence label. It does **not** establish that a source is authentic or supports the exact wording. Human review of the original source, contribution, calculations, dates and confidentiality remains mandatory.
+A passing traceability gate means every non-empty bullet references a known record with an allowed confidence label. It does **not** establish that a source is authentic or supports the exact wording. Human review of the source, contribution, calculations, dates and confidentiality remains mandatory.
 
-The included checks have explicit limits:
+Explicit limits:
 
 - Trigger fixtures are structural regression cases; they do not measure live model activation.
 - Repository validation checks local packaging and references, not external marketplace acceptance.
@@ -252,9 +291,12 @@ The included checks have explicit limits:
 - ATS checks inspect extracted text and structure; they do not emulate every ATS or predict ranking.
 - No score estimates the probability of a job, admission, funding or interview outcome.
 
-See [Validation and safety boundaries](docs/VALIDATION.md) for the full explanation, [human evaluation rubric](evals/quality-rubric.md) for model/harness tests, and [Tools](docs/TOOLS.md) for command details.
+See [Validation and safety boundaries](docs/VALIDATION.md), [human evaluation rubric](evals/quality-rubric.md), and [Tools](docs/TOOLS.md).
 
-## Agent harnesses
+</details>
+
+<details>
+<summary><strong>Agent harnesses (Claude, Codex, Cursor, Gemini, OpenCode)</strong></summary>
 
 | Harness | Included integration path | Validation status |
 |---|---|---|
@@ -267,7 +309,10 @@ See [Validation and safety boundaries](docs/VALIDATION.md) for the full explanat
 
 Platform packaging conventions evolve. Treat these as integration paths, not vendor certification. Validate against each platform's current schema and install in a clean test environment before marketplace publication.
 
-## Repository structure
+</details>
+
+<details>
+<summary><strong>Repository structure</strong></summary>
 
 ```text
 .
@@ -277,6 +322,7 @@ Platform packaging conventions evolve. Treat these as integration paths, not ven
 │   ├── subskills/                   # 14 specialist modules
 │   └── references/                  # evidence model and style guide
 ├── subskills/                       # source modules
+├── commands/                        # 14 Claude Code slash commands
 ├── templates/                       # 12 reusable templates
 ├── examples/                        # schema fixtures and four worked case studies
 ├── scripts/                         # checks, gates and installers
@@ -284,12 +330,16 @@ Platform packaging conventions evolve. Treat these as integration paths, not ven
 ├── evals/                           # positive/negative trigger fixtures
 ├── docs/                            # validation, installation, method, state, compatibility
 ├── docs/images/                     # annotated browser screenshot
-├── .github/workflows/               # Python CI matrix
+├── assets/                          # banner, pipeline diagram, demo video
+├── .github/workflows/               # Python CI + npm publish
 ├── AGENTS.md GEMINI.md              # agent guidance
 └── setup.sh setup.ps1               # installers
 ```
 
-## Development
+</details>
+
+<details>
+<summary><strong>Development</strong></summary>
 
 Python 3.10+:
 
@@ -309,18 +359,29 @@ Optional document dependencies:
 pip install -e '.[docs]'
 ```
 
-## Privacy and safety
-
-Do not commit a completed profile, private contact details, identity numbers, financial information, passwords, health information or confidential employer data. Use anonymised evidence where possible. Review `.gitignore` and `git status` before pushing. Proof CV does not provide legal, immigration, recruitment or admissions determinations; verify current rules with primary sources.
-
-## Contributing
-
-Issues and pull requests are welcome. Please include reproducible examples, avoid real personal data, preserve evidence provenance, and add regression tests when changing scripts or safety behaviour. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
-
-## License and attribution
-
-MIT. Proof CV is an independent project. It adapts publicly documented ideas around composable skills, staged workflows and multi-harness packaging; it does not vendor external code or imply affiliation or endorsement. See [METHOD.md](docs/METHOD.md) for the adaptation boundary.
+</details>
 
 ---
 
-If this approach is useful, **fork the repository**, adapt the templates to your context, and **star it** so others can find it. Contributions that improve evidence quality, accessibility and safe validation are especially welcome.
+## Privacy, contributing, licence
+
+<details>
+<summary><strong>Privacy and safety</strong></summary>
+
+Do not commit a completed profile, private contact details, identity numbers, financial information, passwords, health information or confidential employer data. Use anonymised evidence where possible. Review `.gitignore` and `git status` before pushing. Proof CV does not provide legal, immigration, recruitment or admissions determinations; verify current rules with primary sources.
+
+</details>
+
+<details>
+<summary><strong>Contributing</strong></summary>
+
+Issues and pull requests are welcome. Please include reproducible examples, avoid real personal data, preserve evidence provenance, and add regression tests when changing scripts or safety behaviour. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
+
+</details>
+
+<details>
+<summary><strong>Licence and attribution</strong></summary>
+
+MIT. Proof CV is an independent project. It adapts publicly documented ideas around composable skills, staged workflows and multi-harness packaging; it does not vendor external code or imply affiliation or endorsement. See [METHOD.md](docs/METHOD.md) for the adaptation boundary.
+
+</details>

@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Evidence-first CV, resume and application skill marketplace. One plugin: proof-cv.",
-    "version": "2.1.6"
+    "version": "2.1.7"
   },
   "plugins": [
     {
       "name": "proof-cv",
       "source": "./",
       "description": "Evidence-first CV, resume and career or academic application skill. Traceable claims, natural voice, factual QA and human approval before export. No AI-detector theatre, no ATS promises.",
-      "version": "2.1.6",
+      "version": "2.1.7",
       "author": {
         "name": "Harrypatria",
         "url": "https://github.com/Harrypatria"
