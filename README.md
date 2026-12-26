@@ -10,7 +10,6 @@
   <a href="https://www.npmjs.com/package/proof-cv"><img src="https://img.shields.io/npm/dm/proof-cv?style=flat&label=downloads" alt="npm downloads" /></a>
   <a href="https://github.com/Harrypatria/proof-cv/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/Harrypatria/proof-cv/tests.yml?style=flat&label=tests" alt="Tests" /></a>
   <a href="https://github.com/Harrypatria/proof-cv/commits/main"><img src="https://img.shields.io/github/last-commit/Harrypatria/proof-cv?style=flat&label=updated" alt="Last commit" /></a>
-  <a href="https://github.com/Harrypatria/proof-cv"><img src="https://komarev.com/ghpvc/?username=Harrypatria.proof-cv&label=views&color=0284C7&style=flat" alt="Views" /></a>
 </p>
 
 <a id="slash-commands"></a>
