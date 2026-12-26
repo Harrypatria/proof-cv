@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 736" width="1200" height="736" role="img" aria-labelledby="proofcv-chronicle-title proofcv-chronicle-desc">
+  <title id="proofcv-chronicle-title">Proof CV Command Chronicle</title>
+  <desc id="proofcv-chronicle-desc">Fourteen specialist Proof CV subskills arranged along sweeping concentric U-turn S-curve tracks with top-left sqrt bars, five domain sigils, and a central evidence-finder callout.</desc>
+  <style>
+  :root {
+    --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+    --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+    --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+    --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+    --accent: #38BDF8; --accent-soft: rgba(56,189,248,0.11);
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+      --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+      --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+      --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+      --accent: #0284C7; --accent-soft: rgba(2,132,199,0.09);
+    }
+  }
+  .sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .t-ink { fill: var(--ink); }
+  .t-ink2 { fill: var(--ink-2); }
+  .t-muted { fill: var(--muted); }
+  .t-accent { fill: var(--accent); }
+
+    .sc-track {
+      fill: none;
+      stroke-dasharray: 100;
+      stroke-dashoffset: 100;
+      animation: scDraw 14s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .sc-bar {
+      transform-box: fill-box;
+      transform-origin: bottom center;
+      animation: barRise 14s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .sc-callout-line {
+      stroke-dasharray: 100;
+      stroke-dashoffset: 100;
+      animation: scDraw 14s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    @keyframes scDraw {
+      0% { stroke-dashoffset: 100; opacity: 0.25; }
+      26% { stroke-dashoffset: 0; opacity: 1; }
+      72% { stroke-dashoffset: 0; opacity: 1; }
+      90% { stroke-dashoffset: 100; opacity: 0.3; }
+      100% { stroke-dashoffset: 100; opacity: 0.25; }
+    }
+    @keyframes barRise {
+      0% { transform: scaleY(0.18); opacity: 0.55; }
+      24% { transform: scaleY(1); opacity: 1; }
+      72% { transform: scaleY(1); opacity: 1; }
+      90% { transform: scaleY(0.28); opacity: 0.65; }
+      100% { transform: scaleY(0.18); opacity: 0.55; }
+    }
+  
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+      stroke-dashoffset: 0 !important;
+      transform: none !important;
+      opacity: 1 !important;
+    }
+  }
+  </style>
+  <!-- Upper-left sqrt bar chart -->
+  <g>
+    <text x="108" y="38" class="mono t-muted" font-size="8" letter-spacing="0.06em">SCOPE WEIGHT (SQRT)</text>
+    <line x1="106" y1="56" x2="244" y2="56" stroke="var(--rule)" stroke-width="0.7" />
+    <text x="100" y="59" text-anchor="end" class="mono t-muted" font-size="8">100</text>
+    <line x1="106" y1="80" x2="244" y2="80" stroke="var(--rule)" stroke-width="0.7" />
+    <text x="100" y="83" text-anchor="end" class="mono t-muted" font-size="8">64</text>
+    <line x1="106" y1="105" x2="244" y2="105" stroke="var(--rule)" stroke-width="0.7" />
+    <text x="100" y="108" text-anchor="end" class="mono t-muted" font-size="8">36</text>
+    <text x="100" y="189" text-anchor="end" class="mono t-muted" font-size="8">Phase</text>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="110.4" y="56" width="7.2" height="122" rx="1.2" fill="var(--accent)" fill-opacity="1" class="sc-bar" style="animation-delay:0.000s" />
+      <rect x="109.5" y="180" width="9.1" height="11" fill="var(--accent)" fill-opacity="0.95" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="119.4" y="61" width="7.2" height="117" rx="1.2" fill="var(--accent)" fill-opacity="0.84" class="sc-bar" style="animation-delay:0.035s" />
+      <rect x="118.5" y="180" width="9.1" height="11" fill="var(--accent)" fill-opacity="0.95" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="128.4" y="66" width="7.2" height="112" rx="1.2" fill="var(--accent)" fill-opacity="0.84" class="sc-bar" style="animation-delay:0.070s" />
+      <rect x="127.5" y="180" width="9.1" height="11" fill="var(--accent)" fill-opacity="0.95" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="137.4" y="80" width="7.2" height="98" rx="1.2" fill="var(--g1)" fill-opacity="0.78" class="sc-bar" style="animation-delay:0.105s" />
+      <rect x="136.5" y="180" width="9.1" height="11" fill="var(--g1)" fill-opacity="0.78" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="146.4" y="70" width="7.2" height="108" rx="1.2" fill="var(--g1)" fill-opacity="0.78" class="sc-bar" style="animation-delay:0.140s" />
+      <rect x="145.5" y="180" width="9.1" height="11" fill="var(--g1)" fill-opacity="0.78" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="155.4" y="74" width="7.2" height="104" rx="1.2" fill="var(--g1)" fill-opacity="0.78" class="sc-bar" style="animation-delay:0.175s" />
+      <rect x="154.5" y="180" width="9.1" height="11" fill="var(--g1)" fill-opacity="0.78" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="164.4" y="82" width="7.2" height="96" rx="1.2" fill="var(--g1)" fill-opacity="0.78" class="sc-bar" style="animation-delay:0.210s" />
+      <rect x="163.5" y="180" width="9.1" height="11" fill="var(--g1)" fill-opacity="0.78" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="173.4" y="69" width="7.2" height="109" rx="1.2" fill="var(--g1)" fill-opacity="0.78" class="sc-bar" style="animation-delay:0.245s" />
+      <rect x="172.5" y="180" width="9.1" height="11" fill="var(--g1)" fill-opacity="0.78" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="182.4" y="72" width="7.2" height="106" rx="1.2" fill="var(--g2)" fill-opacity="0.62" class="sc-bar" style="animation-delay:0.280s" />
+      <rect x="181.5" y="180" width="9.1" height="11" fill="var(--g2)" fill-opacity="0.62" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="191.4" y="77" width="7.2" height="101" rx="1.2" fill="var(--g2)" fill-opacity="0.62" class="sc-bar" style="animation-delay:0.315s" />
+      <rect x="190.5" y="180" width="9.1" height="11" fill="var(--g2)" fill-opacity="0.62" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="200.4" y="73" width="7.2" height="105" rx="1.2" fill="var(--g3)" fill-opacity="0.45" class="sc-bar" style="animation-delay:0.350s" />
+      <rect x="199.5" y="180" width="9.1" height="11" fill="var(--g3)" fill-opacity="0.45" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="209.4" y="83" width="7.2" height="95" rx="1.2" fill="var(--g3)" fill-opacity="0.45" class="sc-bar" style="animation-delay:0.385s" />
+      <rect x="208.5" y="180" width="9.1" height="11" fill="var(--g3)" fill-opacity="0.45" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="218.4" y="79" width="7.2" height="99" rx="1.2" fill="var(--g3)" fill-opacity="0.45" class="sc-bar" style="animation-delay:0.420s" />
+      <rect x="217.5" y="180" width="9.1" height="11" fill="var(--g3)" fill-opacity="0.45" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="227.4" y="87" width="7.2" height="91" rx="1.2" fill="var(--g3)" fill-opacity="0.45" class="sc-bar" style="animation-delay:0.455s" />
+      <rect x="226.5" y="180" width="9.1" height="11" fill="var(--g3)" fill-opacity="0.45" />
+    </a>
+  </g>
+
+  <!-- Upper-right title, narrative & 5 domain sigils -->
+  <g>
+    <text x="316" y="48" class="sans t-ink" font-size="33" font-weight="800" letter-spacing="-0.03em">COMMAND CHRONICLE</text>
+    <a href="https://github.com/Harrypatria/proof-cv#slash-commands" target="_blank" rel="noopener noreferrer">
+      <text x="1166" y="46" text-anchor="end" class="mono t-muted" font-size="9.2" letter-spacing="0.05em">14 SUBSKILLS + MASTER ↗</text>
+    </a>
+    <text x="316" y="76" class="sans t-ink2" font-size="12.2">14 specialist subskills anchored by <tspan class="t-accent" font-weight="700">evidence-finder</tspan> across Evidence, Diagnostic, Drafting, Firewall &amp; Delivery.</text>
+    <text x="316" y="96" class="mono t-muted" font-size="9.6">Width encodes workflow scope · Filled dots mark active authoring &amp; audit stages · Click any track for GitHub.</text>
+    <g transform="translate(374, 146)">
+      <circle cx="0" cy="0" r="24" fill="var(--sigil-bg)" stroke="var(--accent)" stroke-width="1.6" />
+      <path d="M 0 -9 L 7 8 L 0 4 L -7 8 Z" fill="none" stroke="var(--accent)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="0" y="40" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="var(--accent)">Evidence</text>
+      <text x="0" y="53" text-anchor="middle" class="mono t-muted" font-size="8.2">03 · 04 · 08</text>
+    </g>
+    <g transform="translate(498, 146)">
+      <circle cx="0" cy="0" r="24" fill="var(--sigil-bg)" stroke="var(--g2)" stroke-width="1.1" />
+      <path d="M -6 -6 H 6 V 6 H -6 Z M -3 -1 H 3 M -3 2.5 H 1" fill="none" stroke="var(--g2)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="0" y="40" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="var(--ink)">Diagnostic</text>
+      <text x="0" y="53" text-anchor="middle" class="mono t-muted" font-size="8.2">01 · 02</text>
+    </g>
+    <g transform="translate(622, 146)">
+      <circle cx="0" cy="0" r="24" fill="var(--sigil-bg)" stroke="var(--g2)" stroke-width="1.1" />
+      <path d="M -7 5 L -2 -3 L 2 2 L 7 -6" fill="none" stroke="var(--g2)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="0" y="40" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="var(--ink)">Drafting</text>
+      <text x="0" y="53" text-anchor="middle" class="mono t-muted" font-size="8.2">05 · 06 · 07</text>
+    </g>
+    <g transform="translate(746, 146)">
+      <circle cx="0" cy="0" r="24" fill="var(--sigil-bg)" stroke="var(--g2)" stroke-width="1.1" />
+      <path d="M -7 -5 H 7 V 5 H -7 Z M -7 -1 H 7" fill="none" stroke="var(--g2)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="0" y="40" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="var(--ink)">Firewall</text>
+      <text x="0" y="53" text-anchor="middle" class="mono t-muted" font-size="8.2">09 · 10</text>
+    </g>
+    <g transform="translate(870, 146)">
+      <circle cx="0" cy="0" r="24" fill="var(--sigil-bg)" stroke="var(--g2)" stroke-width="1.1" />
+      <path d="M 0 0 m -7 0 a 7 7 0 1 0 14 0 a 7 7 0 1 0 -14 0 M 0 0 m -2 0 a 2 2 0 1 0 4 0 a 2 2 0 1 0 -4 0" fill="none" stroke="var(--g2)" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="0" y="40" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="var(--ink)">Delivery</text>
+      <text x="0" y="53" text-anchor="middle" class="mono t-muted" font-size="8.2">11–14</text>
+    </g>
+    <!-- Compact right legend -->
+    <g transform="translate(972, 134)">
+      <circle cx="0" cy="0" r="3.8" fill="var(--g2)" />
+      <text x="12" y="3.5" class="mono t-ink2" font-size="9">Active authoring/audit</text>
+      <circle cx="0" cy="20" r="3.8" fill="none" stroke="var(--g2)" stroke-width="1.5" />
+      <text x="12" y="23.5" class="mono t-ink2" font-size="9">Delivery &amp; tracking</text>
+      <line x1="-6" y1="40" x2="6" y2="40" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round" />
+      <text x="12" y="43.5" class="mono t-ink2" font-size="9">Thickness = scope</text>
+    </g>
+  </g>
+
+  <!-- Sweeping S-curve timeline caption -->
+  <text x="568" y="236" text-anchor="middle" class="mono t-muted" font-size="9" letter-spacing="0.06em">01 INTAKE — 14 TRACKER</text>
+  <line x1="568" y1="242" x2="568" y2="253" stroke="var(--rule)" stroke-width="1" />
+
+  <!-- 14 exact tangent concentric S-curve tracks -->
+  <g>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <path d="M 231.0 192 L 231.0 224 A 36.0 36.0 0 0 0 267 260.0 L 842 260.0 A 195.0 195.0 0 0 1 842 650.0 L 326 650.0 A 163.0 163.0 0 0 1 163.0 487" pathLength="100" stroke="var(--g3)" stroke-width="1.98" stroke-opacity="0.36" stroke-linecap="round" class="sc-track" style="animation-delay:0.520s" />
+      <circle cx="163.0" cy="487" r="3.2" fill="var(--node-bg)" stroke="var(--g3)" stroke-width="1.5" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <path d="M 222.0 192 L 222.0 224 A 45.0 45.0 0 0 0 267 269.0 L 842 269.0 A 186.0 186.0 0 0 1 842 641.0 L 326 641.0 A 154.0 154.0 0 0 1 172.0 487" pathLength="100" stroke="var(--g3)" stroke-width="2.12" stroke-opacity="0.36" stroke-linecap="round" class="sc-track" style="animation-delay:0.480s" />
+      <circle cx="172.0" cy="487" r="3.2" fill="var(--node-bg)" stroke="var(--g3)" stroke-width="1.5" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <path d="M 213.0 192 L 213.0 224 A 54.0 54.0 0 0 0 267 278.0 L 842 278.0 A 177.0 177.0 0 0 1 842 632.0 L 326 632.0 A 145.0 145.0 0 0 1 181.0 487" pathLength="100" stroke="var(--g3)" stroke-width="2.04" stroke-opacity="0.36" stroke-linecap="round" class="sc-track" style="animation-delay:0.440s" />
+      <circle cx="181.0" cy="487" r="3.2" fill="var(--node-bg)" stroke="var(--g3)" stroke-width="1.5" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <path d="M 204.0 192 L 204.0 224 A 63.0 63.0 0 0 0 267 287.0 L 842 287.0 A 168.0 168.0 0 0 1 842 623.0 L 326 623.0 A 136.0 136.0 0 0 1 190.0 487" pathLength="100" stroke="var(--g3)" stroke-width="2.24" stroke-opacity="0.36" stroke-linecap="round" class="sc-track" style="animation-delay:0.400s" />
+      <circle cx="190.0" cy="487" r="3.2" fill="var(--node-bg)" stroke="var(--g3)" stroke-width="1.5" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <path d="M 195.0 192 L 195.0 224 A 72.0 72.0 0 0 0 267 296.0 L 842 296.0 A 159.0 159.0 0 0 1 842 614.0 L 326 614.0 A 127.0 127.0 0 0 1 199.0 487" pathLength="100" stroke="var(--g2)" stroke-width="2.15" stroke-opacity="0.5" stroke-linecap="round" class="sc-track" style="animation-delay:0.360s" />
+      <circle cx="199.0" cy="487" r="3.2" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.5" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <path d="M 186.0 192 L 186.0 224 A 81.0 81.0 0 0 0 267 305.0 L 842 305.0 A 150.0 150.0 0 0 1 842 605.0 L 326 605.0 A 118.0 118.0 0 0 1 208.0 487" pathLength="100" stroke="var(--g2)" stroke-width="2.26" stroke-opacity="0.5" stroke-linecap="round" class="sc-track" style="animation-delay:0.320s" />
+      <circle cx="208.0" cy="487" r="3.2" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.5" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <path d="M 177.0 192 L 177.0 224 A 90.0 90.0 0 0 0 267 314.0 L 842 314.0 A 141.0 141.0 0 0 1 842 596.0 L 326 596.0 A 109.0 109.0 0 0 1 217.0 487" pathLength="100" stroke="var(--g1)" stroke-width="2.32" stroke-opacity="0.68" stroke-linecap="round" class="sc-track" style="animation-delay:0.280s" />
+      <circle cx="217.0" cy="487" r="3.2" fill="var(--node-bg)" stroke="var(--g1)" stroke-width="1.5" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <path d="M 168.0 192 L 168.0 224 A 99.0 99.0 0 0 0 267 323.0 L 842 323.0 A 132.0 132.0 0 0 1 842 587.0 L 326 587.0 A 100.0 100.0 0 0 1 226.0 487" pathLength="100" stroke="var(--g1)" stroke-width="2.07" stroke-opacity="0.68" stroke-linecap="round" class="sc-track" style="animation-delay:0.240s" />
+      <circle cx="226.0" cy="487" r="3.2" fill="var(--node-bg)" stroke="var(--g1)" stroke-width="1.5" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <path d="M 159.0 192 L 159.0 224 A 108.0 108.0 0 0 0 267 332.0 L 842 332.0 A 123.0 123.0 0 0 1 842 578.0 L 326 578.0 A 91.0 91.0 0 0 1 235.0 487" pathLength="100" stroke="var(--g1)" stroke-width="2.21" stroke-opacity="0.68" stroke-linecap="round" class="sc-track" style="animation-delay:0.200s" />
+      <circle cx="235.0" cy="487" r="3.2" fill="var(--g1)" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <path d="M 150.0 192 L 150.0 224 A 117.0 117.0 0 0 0 267 341.0 L 842 341.0 A 114.0 114.0 0 0 1 842 569.0 L 326 569.0 A 82.0 82.0 0 0 1 244.0 487" pathLength="100" stroke="var(--g1)" stroke-width="2.29" stroke-opacity="0.68" stroke-linecap="round" class="sc-track" style="animation-delay:0.160s" />
+      <circle cx="244.0" cy="487" r="3.2" fill="var(--g1)" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <path d="M 141.0 192 L 141.0 224 A 126.0 126.0 0 0 0 267 350.0 L 842 350.0 A 105.0 105.0 0 0 1 842 560.0 L 326 560.0 A 73.0 73.0 0 0 1 253.0 487" pathLength="100" stroke="var(--g1)" stroke-width="2.10" stroke-opacity="0.68" stroke-linecap="round" class="sc-track" style="animation-delay:0.120s" />
+      <circle cx="253.0" cy="487" r="3.2" fill="var(--g1)" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <path d="M 132.0 192 L 132.0 224 A 135.0 135.0 0 0 0 267 359.0 L 842 359.0 A 96.0 96.0 0 0 1 842 551.0 L 326 551.0 A 64.0 64.0 0 0 1 262.0 487" pathLength="100" stroke="var(--accent)" stroke-width="2.40" stroke-opacity="0.72" stroke-linecap="round" class="sc-track" style="animation-delay:0.080s" />
+      <circle cx="262.0" cy="487" r="3.2" fill="var(--accent)" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <path d="M 123.0 192 L 123.0 224 A 144.0 144.0 0 0 0 267 368.0 L 842 368.0 A 87.0 87.0 0 0 1 842 542.0 L 326 542.0 A 55.0 55.0 0 0 1 271.0 487" pathLength="100" stroke="var(--accent)" stroke-width="2.40" stroke-opacity="0.72" stroke-linecap="round" class="sc-track" style="animation-delay:0.040s" />
+      <circle cx="271.0" cy="487" r="3.2" fill="var(--accent)" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <path d="M 114.0 192 L 114.0 224 A 153.0 153.0 0 0 0 267 377.0 L 842 377.0 A 78.0 78.0 0 0 1 842 533.0 L 326 533.0 A 46.0 46.0 0 0 1 280.0 487" pathLength="100" stroke="var(--accent)" stroke-width="3.60" stroke-opacity="0.96" stroke-linecap="round" class="sc-track" style="animation-delay:0.000s" />
+      <circle cx="280.0" cy="487" r="4.4" fill="var(--accent)" />
+    </a>
+  </g>
+
+  <!-- Dot row labels on bottom-left -->
+  <g>
+    <text x="163" y="464" text-anchor="middle" class="mono t-muted" font-size="8.6">Delivery</text>
+    <text x="280" y="460" text-anchor="middle" class="mono t-accent" font-size="9.2" font-weight="600">Ef (03)</text>
+    <line x1="280" y1="466" x2="280" y2="478" stroke="var(--accent)" stroke-width="1" stroke-opacity="0.7" />
+  </g>
+
+  <!-- Zero-crossing hollow center callout pocket -->
+  <g>
+    <circle cx="568" cy="377" r="4.8" fill="var(--accent)" />
+    <line x1="568" y1="382" x2="568" y2="424" pathLength="100" stroke="var(--accent)" stroke-width="1.3" class="sc-callout-line" />
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <text x="568" y="446" text-anchor="middle" class="sans t-accent" font-size="16" font-weight="800">evidence-finder ↗</text>
+      <text x="568" y="465" text-anchor="middle" class="mono t-ink2" font-size="10">03 · Core Ledger · Source IDs</text>
+      <text x="568" y="482" text-anchor="middle" class="mono t-muted" font-size="8.9">Links every claim to verifiable records</text>
+    </a>
+  </g>
+
+  <!-- Bottom-left READING THE S-CURVE legend -->
+  <g transform="translate(28, 566)">
+    <text x="0" y="0" class="mono t-muted" font-size="8.5" font-weight="600" letter-spacing="0.06em">READING THE S-CURVE</text>
+    <line x1="0" y1="9" x2="148" y2="9" stroke="var(--rule)" stroke-width="0.9" />
+    <text x="0" y="28" class="mono t-muted" font-size="8.4">Top bars → scope (sqrt)</text>
+    <text x="0" y="45" class="mono t-muted" font-size="8.4">Bands → 5 phase sigils</text>
+    <text x="0" y="62" class="mono t-muted" font-size="8.4">Arcs → concentric paths</text>
+    <text x="0" y="79" class="mono t-muted" font-size="8.4">Tips → workflow state</text>
+  </g>
+
+  <!-- Footer rule -->
+  <line x1="28" y1="698" x2="1172" y2="698" stroke="var(--rule)" stroke-width="1" />
+  <text x="28" y="717" class="mono t-muted" font-size="8.8">Proof CV modular workflow · Click any bar, track or dot to open subskills</text>
+  <text x="1172" y="717" text-anchor="end" class="mono t-ink2" font-size="8.8">15 slash commands · 5 phases · MIT</text>
+</svg>

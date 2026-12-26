@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 572" width="1200" height="572" role="img" aria-labelledby="proofcv-periodic-title proofcv-periodic-desc">
+  <title id="proofcv-periodic-title">Periodic Table of Proof CV Modules</title>
+  <desc id="proofcv-periodic-desc">Chemical periodic table layout organizing 28 Proof CV modules into tall side towers and a central valley with specimen key and module totals.</desc>
+  <style>
+  :root {
+    --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+    --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+    --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+    --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+    --accent: #38BDF8; --accent-soft: rgba(56,189,248,0.11);
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+      --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+      --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+      --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+      --accent: #0284C7; --accent-soft: rgba(2,132,199,0.09);
+    }
+  }
+  .sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .t-ink { fill: var(--ink); }
+  .t-ink2 { fill: var(--ink-2); }
+  .t-muted { fill: var(--muted); }
+  .t-accent { fill: var(--accent); }
+
+    .pt-bar {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: ptSweep 13s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .pt-tile-hi {
+      animation: ptGlow 13s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    @keyframes ptSweep {
+      0% { transform: scaleX(0.32); opacity: 0.5; }
+      24% { transform: scaleX(1); opacity: 1; }
+      72% { transform: scaleX(1); opacity: 1; }
+      90% { transform: scaleX(0.42); opacity: 0.55; }
+      100% { transform: scaleX(0.32); opacity: 0.5; }
+    }
+    @keyframes ptGlow {
+      0%, 100% { stroke-opacity: 0.65; }
+      28%, 68% { stroke-opacity: 1; }
+    }
+  
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+      stroke-dashoffset: 0 !important;
+      transform: none !important;
+      opacity: 1 !important;
+    }
+  }
+  </style>
+  <!-- Editorial header -->
+  <g>
+    <text x="28" y="44" class="sans t-ink" font-size="27" font-weight="800" letter-spacing="-0.03em">PERIODIC TABLE OF MODULES</text>
+    <a href="https://github.com/Harrypatria/proof-cv" target="_blank" rel="noopener noreferrer">
+      <text x="1172" y="42" text-anchor="end" class="mono t-accent" font-size="9.5" letter-spacing="0.05em">HARRYPATRIA/PROOF-CV ↗ · 28 MODULES · 15 COMMANDS</text>
+    </a>
+    <line x1="28" y1="58" x2="1172" y2="58" stroke="var(--rule)" stroke-width="1" />
+  </g>
+
+  <!-- Family brackets -->
+  <g>
+    <text x="137.8" y="122" text-anchor="middle" class="mono" font-size="8.8" font-weight="700" letter-spacing="0.06em" fill="var(--accent)">CORE &amp; EVIDENCE</text>
+    <text x="137.8" y="134" text-anchor="middle" class="mono t-muted" font-size="7.8">2 core · 6 skills</text>
+    <path d="M 28.0 142 V 138 H 247.5 V 142" fill="none" stroke="var(--accent)" stroke-width="1" stroke-opacity="0.65" />
+    <text x="368.8" y="318" text-anchor="middle" class="mono" font-size="8.8" font-weight="700" letter-spacing="0.06em" fill="var(--ink-2)">DRAFTING &amp; AUDIT</text>
+    <text x="368.8" y="330" text-anchor="middle" class="mono t-muted" font-size="7.8">4 subskills</text>
+    <path d="M 259.0 338 V 334 H 478.5 V 338" fill="none" stroke="var(--rule)" stroke-width="1" stroke-opacity="1" />
+    <text x="599.8" y="318" text-anchor="middle" class="mono" font-size="8.8" font-weight="700" letter-spacing="0.06em" fill="var(--ink-2)">BUILD &amp; CAREER</text>
+    <text x="599.8" y="330" text-anchor="middle" class="mono t-muted" font-size="7.8">4 subskills</text>
+    <path d="M 490.0 338 V 334 H 709.5 V 338" fill="none" stroke="var(--rule)" stroke-width="1" stroke-opacity="1" />
+    <text x="830.8" y="318" text-anchor="middle" class="mono" font-size="8.8" font-weight="700" letter-spacing="0.06em" fill="var(--ink-2)">CORE TEMPLATES</text>
+    <text x="830.8" y="330" text-anchor="middle" class="mono t-muted" font-size="7.8">4 scaffolds</text>
+    <path d="M 721.0 338 V 334 H 940.5 V 338" fill="none" stroke="var(--rule)" stroke-width="1" stroke-opacity="1" />
+    <text x="1061.8" y="122" text-anchor="middle" class="mono" font-size="8.8" font-weight="700" letter-spacing="0.06em" fill="var(--ink-2)">APP TEMPLATES</text>
+    <text x="1061.8" y="134" text-anchor="middle" class="mono t-muted" font-size="7.8">8 scaffolds</text>
+    <path d="M 952.0 142 V 138 H 1171.5 V 142" fill="none" stroke="var(--rule)" stroke-width="1" stroke-opacity="1" />
+  </g>
+
+  <!-- Open valley anatomy key & totals -->
+  <g>
+    <rect x="267.0" y="144" width="148" height="148" rx="8" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.8" />
+    <text x="280.0" y="167" class="mono t-muted" font-size="10">03</text>
+    <text x="402.0" y="167" text-anchor="end" class="mono t-muted" font-size="10">SC</text>
+    <text x="280.0" y="216" class="sans t-accent" font-size="40" font-weight="800" letter-spacing="-0.04em">Ef</text>
+    <text x="280.0" y="240" class="sans t-ink" font-size="12.5" font-weight="700">evidence-find ↗</text>
+    <text x="280.0" y="258" class="mono t-muted" font-size="9">core · ledger</text>
+    <rect x="280.0" y="272" width="122" height="4.5" rx="2.25" fill="var(--track)" />
+    <rect x="280.0" y="272" width="122" height="4.5" rx="2.25" fill="var(--accent)" />
+
+    <!-- Specimen pointer callouts -->
+    <line x1="415.0" y1="164" x2="443.0" y2="164" stroke="var(--rule)" stroke-width="1" />
+    <text x="449.0" y="167" class="mono t-muted" font-size="8.4">Index · Type (SC/MD/CS/PY)</text>
+
+    <line x1="415.0" y1="205" x2="443.0" y2="205" stroke="var(--accent)" stroke-width="1.1" />
+    <circle cx="415.0" cy="205" r="2.6" fill="var(--accent)" />
+    <text x="449.0" y="208" class="mono t-ink" font-size="8.4" font-weight="600">Symbol · Core evidence hub</text>
+
+    <line x1="415.0" y1="238" x2="443.0" y2="238" stroke="var(--rule)" stroke-width="1" />
+    <text x="449.0" y="241" class="mono t-muted" font-size="8.4">Click any tile to open repo</text>
+
+    <line x1="415.0" y1="274" x2="443.0" y2="274" stroke="var(--rule)" stroke-width="1" />
+    <text x="449.0" y="277" class="mono t-muted" font-size="8.4">Phase · Workflow centrality</text>
+    <text x="651.5" y="160" class="mono t-muted" font-size="8.6" font-weight="600" letter-spacing="0.06em">MODULE TOTALS (28 FILES)</text>
+    <text x="651.5" y="194" class="sans t-accent" font-size="29" font-weight="800" letter-spacing="-0.03em">15</text>
+    <text x="651.5" y="209" class="mono t-muted" font-size="8.4">Commands</text>
+    <text x="747.5" y="194" class="sans t-ink" font-size="29" font-weight="800" letter-spacing="-0.03em">12</text>
+    <text x="747.5" y="209" class="mono t-muted" font-size="8.4">Templates</text>
+    <text x="845.5" y="194" class="sans t-ink" font-size="29" font-weight="800" letter-spacing="-0.03em">6</text>
+    <text x="845.5" y="209" class="mono t-muted" font-size="8.4">Harnesses</text>
+
+    <text x="651.5" y="238" class="mono t-muted" font-size="8.1">14 subskills · 12 templates · 2 core files</text>
+    <rect x="651.5" y="248" width="141" height="9" rx="2" fill="var(--accent)" />
+    <rect x="794.5" y="248" width="121" height="9" rx="2" fill="var(--g1)" />
+    <rect x="917.5" y="248" width="20" height="9" rx="2" fill="var(--g3)" />
+    <text x="651.5" y="272" class="mono t-muted" font-size="8">Skills 50% · Templates 43% · Core 7%</text>
+  </g>
+
+  <!-- 28 chemical-table module tiles -->
+  <g>
+    <a href="https://github.com/Harrypatria/proof-cv/blob/main/SKILL.md" target="_blank" rel="noopener noreferrer">
+      <rect x="28.0" y="148" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="37.0" y="164" class="mono t-muted" font-size="8">01</text>
+      <text x="123.0" y="164" text-anchor="end" class="mono t-muted" font-size="7.8">MD</text>
+      <text x="37.0" y="192" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Sk</text>
+      <text x="37.0" y="207" class="sans t-ink" font-size="9.4" font-weight="600">SKILL.md</text>
+      <text x="37.0" y="219" class="mono t-muted" font-size="7.6">entry · root</text>
+      <rect x="37.0" y="226" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="37.0" y="226" width="81" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.000s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/scripts" target="_blank" rel="noopener noreferrer">
+      <rect x="143.5" y="148" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="152.5" y="164" class="mono t-muted" font-size="8">02</text>
+      <text x="238.5" y="164" text-anchor="end" class="mono t-muted" font-size="7.8">PY</text>
+      <text x="152.5" y="192" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Cg</text>
+      <text x="152.5" y="207" class="sans t-ink" font-size="9.4" font-weight="600">claim_gate</text>
+      <text x="152.5" y="219" class="mono t-muted" font-size="7.6">gate · script</text>
+      <rect x="152.5" y="226" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="152.5" y="226" width="76" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.040s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="28.0" y="246" width="104" height="88" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.8" class="pt-tile-hi" />
+      <text x="37.0" y="262" class="mono t-muted" font-size="8">03</text>
+      <text x="123.0" y="262" text-anchor="end" class="mono t-muted" font-size="7.8">SC</text>
+      <text x="37.0" y="290" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--accent)">Ef</text>
+      <text x="37.0" y="305" class="sans t-ink" font-size="9.4" font-weight="600">evidence-find</text>
+      <text x="37.0" y="317" class="mono t-muted" font-size="7.6">core · ledger</text>
+      <rect x="37.0" y="324" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="37.0" y="324" width="86" height="3.2" rx="1.6" fill="var(--accent)" class="pt-bar" style="animation-delay:0.080s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="143.5" y="246" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="152.5" y="262" class="mono t-muted" font-size="8">04</text>
+      <text x="238.5" y="262" text-anchor="end" class="mono t-muted" font-size="7.8">SC</text>
+      <text x="152.5" y="290" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Hc</text>
+      <text x="152.5" y="305" class="sans t-ink" font-size="9.4" font-weight="600">health-check</text>
+      <text x="152.5" y="317" class="mono t-muted" font-size="7.6">diag · audit</text>
+      <rect x="152.5" y="324" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="152.5" y="324" width="58" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.120s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="28.0" y="344" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="37.0" y="360" class="mono t-muted" font-size="8">05</text>
+      <text x="123.0" y="360" text-anchor="end" class="mono t-muted" font-size="7.8">SC</text>
+      <text x="37.0" y="388" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Od</text>
+      <text x="37.0" y="403" class="sans t-ink" font-size="9.4" font-weight="600">opp-decoder</text>
+      <text x="37.0" y="415" class="mono t-muted" font-size="7.6">diag · matrix</text>
+      <rect x="37.0" y="422" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="37.0" y="422" width="67" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.160s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="143.5" y="344" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="152.5" y="360" class="mono t-muted" font-size="8">06</text>
+      <text x="238.5" y="360" text-anchor="end" class="mono t-muted" font-size="7.8">SC</text>
+      <text x="152.5" y="388" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Rw</text>
+      <text x="152.5" y="403" class="sans t-ink" font-size="9.4" font-weight="600">resume-writer</text>
+      <text x="152.5" y="415" class="mono t-muted" font-size="7.6">draft · cv</text>
+      <rect x="152.5" y="422" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="152.5" y="422" width="76" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.200s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="28.0" y="442" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="37.0" y="458" class="mono t-muted" font-size="8">07</text>
+      <text x="123.0" y="458" text-anchor="end" class="mono t-muted" font-size="7.8">SC</text>
+      <text x="37.0" y="486" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Lw</text>
+      <text x="37.0" y="501" class="sans t-ink" font-size="9.4" font-weight="600">letter-writer</text>
+      <text x="37.0" y="513" class="mono t-muted" font-size="7.6">draft · note</text>
+      <rect x="37.0" y="520" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="37.0" y="520" width="64" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.240s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="143.5" y="442" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="152.5" y="458" class="mono t-muted" font-size="8">08</text>
+      <text x="238.5" y="458" text-anchor="end" class="mono t-muted" font-size="7.8">SC</text>
+      <text x="152.5" y="486" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Nv</text>
+      <text x="152.5" y="501" class="sans t-ink" font-size="9.4" font-weight="600">natural-voice</text>
+      <text x="152.5" y="513" class="mono t-muted" font-size="7.6">edit · prose</text>
+      <rect x="152.5" y="520" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="152.5" y="520" width="71" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.280s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="259.0" y="344" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="268.0" y="360" class="mono t-muted" font-size="8">09</text>
+      <text x="354.0" y="360" text-anchor="end" class="mono t-muted" font-size="7.8">SC</text>
+      <text x="268.0" y="388" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Ah</text>
+      <text x="268.0" y="403" class="sans t-ink" font-size="9.4" font-weight="600">app-helper</text>
+      <text x="268.0" y="415" class="mono t-muted" font-size="7.6">draft · forms</text>
+      <rect x="268.0" y="422" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="268.0" y="422" width="57" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.320s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="374.5" y="344" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--accent)" stroke-width="1.25" class="" />
+      <text x="383.5" y="360" class="mono t-muted" font-size="8">10</text>
+      <text x="469.5" y="360" text-anchor="end" class="mono t-muted" font-size="7.8">SC</text>
+      <text x="383.5" y="388" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--accent)">Fv</text>
+      <text x="383.5" y="403" class="sans t-ink" font-size="9.4" font-weight="600">fact-verifier</text>
+      <text x="383.5" y="415" class="mono t-muted" font-size="7.6">audit · claims</text>
+      <rect x="383.5" y="422" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="383.5" y="422" width="82" height="3.2" rx="1.6" fill="var(--accent)" class="pt-bar" style="animation-delay:0.360s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="259.0" y="442" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="268.0" y="458" class="mono t-muted" font-size="8">11</text>
+      <text x="354.0" y="458" text-anchor="end" class="mono t-muted" font-size="7.8">SC</text>
+      <text x="268.0" y="486" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Ca</text>
+      <text x="268.0" y="501" class="sans t-ink" font-size="9.4" font-weight="600">consistency</text>
+      <text x="268.0" y="513" class="mono t-muted" font-size="7.6">audit · cross</text>
+      <rect x="268.0" y="520" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="268.0" y="520" width="65" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.400s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="374.5" y="442" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="383.5" y="458" class="mono t-muted" font-size="8">12</text>
+      <text x="469.5" y="458" text-anchor="end" class="mono t-muted" font-size="7.8">SC</text>
+      <text x="383.5" y="486" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Rr</text>
+      <text x="383.5" y="501" class="sans t-ink" font-size="9.4" font-weight="600">risk-review</text>
+      <text x="383.5" y="513" class="mono t-muted" font-size="7.6">audit · gaps</text>
+      <rect x="383.5" y="520" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="383.5" y="520" width="60" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.440s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="490.0" y="344" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="499.0" y="360" class="mono t-muted" font-size="8">13</text>
+      <text x="585.0" y="360" text-anchor="end" class="mono t-muted" font-size="7.8">SC</text>
+      <text x="499.0" y="388" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Db</text>
+      <text x="499.0" y="403" class="sans t-ink" font-size="9.4" font-weight="600">doc-builder</text>
+      <text x="499.0" y="415" class="mono t-muted" font-size="7.6">build · pdf</text>
+      <rect x="499.0" y="422" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="499.0" y="422" width="69" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.480s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="605.5" y="344" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="614.5" y="360" class="mono t-muted" font-size="8">14</text>
+      <text x="700.5" y="360" text-anchor="end" class="mono t-muted" font-size="7.8">SC</text>
+      <text x="614.5" y="388" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Ar</text>
+      <text x="614.5" y="403" class="sans t-ink" font-size="9.4" font-weight="600">ats-read</text>
+      <text x="614.5" y="415" class="mono t-muted" font-size="7.6">check · text</text>
+      <rect x="614.5" y="422" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="614.5" y="422" width="58" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.520s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="490.0" y="442" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="499.0" y="458" class="mono t-muted" font-size="8">15</text>
+      <text x="585.0" y="458" text-anchor="end" class="mono t-muted" font-size="7.8">SC</text>
+      <text x="499.0" y="486" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Ip</text>
+      <text x="499.0" y="501" class="sans t-ink" font-size="9.4" font-weight="600">interview</text>
+      <text x="499.0" y="513" class="mono t-muted" font-size="7.6">prep · star</text>
+      <rect x="499.0" y="520" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="499.0" y="520" width="64" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.560s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/subskills" target="_blank" rel="noopener noreferrer">
+      <rect x="605.5" y="442" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="614.5" y="458" class="mono t-muted" font-size="8">16</text>
+      <text x="700.5" y="458" text-anchor="end" class="mono t-muted" font-size="7.8">SC</text>
+      <text x="614.5" y="486" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Tr</text>
+      <text x="614.5" y="501" class="sans t-ink" font-size="9.4" font-weight="600">tracker</text>
+      <text x="614.5" y="513" class="mono t-muted" font-size="7.6">ops · offers</text>
+      <rect x="614.5" y="520" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="614.5" y="520" width="52" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.600s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/templates" target="_blank" rel="noopener noreferrer">
+      <rect x="721.0" y="344" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="730.0" y="360" class="mono t-muted" font-size="8">17</text>
+      <text x="816.0" y="360" text-anchor="end" class="mono t-muted" font-size="7.8">MD</text>
+      <text x="730.0" y="388" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Mp</text>
+      <text x="730.0" y="403" class="sans t-ink" font-size="9.4" font-weight="600">master-prof</text>
+      <text x="730.0" y="415" class="mono t-muted" font-size="7.6">t01 · profile</text>
+      <rect x="730.0" y="422" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="730.0" y="422" width="72" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.640s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/templates" target="_blank" rel="noopener noreferrer">
+      <rect x="836.5" y="344" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--accent)" stroke-width="1.25" class="" />
+      <text x="845.5" y="360" class="mono t-muted" font-size="8">18</text>
+      <text x="931.5" y="360" text-anchor="end" class="mono t-muted" font-size="7.8">CS</text>
+      <text x="845.5" y="388" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--accent)">El</text>
+      <text x="845.5" y="403" class="sans t-ink" font-size="9.4" font-weight="600">evid-ledger</text>
+      <text x="845.5" y="415" class="mono t-muted" font-size="7.6">t02 · ledger</text>
+      <rect x="845.5" y="422" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="845.5" y="422" width="81" height="3.2" rx="1.6" fill="var(--accent)" class="pt-bar" style="animation-delay:0.680s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/templates" target="_blank" rel="noopener noreferrer">
+      <rect x="721.0" y="442" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="730.0" y="458" class="mono t-muted" font-size="8">19</text>
+      <text x="816.0" y="458" text-anchor="end" class="mono t-muted" font-size="7.8">MD</text>
+      <text x="730.0" y="486" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Tc</text>
+      <text x="730.0" y="501" class="sans t-ink" font-size="9.4" font-weight="600">criteria-mx</text>
+      <text x="730.0" y="513" class="mono t-muted" font-size="7.6">t03 · match</text>
+      <rect x="730.0" y="520" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="730.0" y="520" width="65" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.720s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/templates" target="_blank" rel="noopener noreferrer">
+      <rect x="836.5" y="442" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="845.5" y="458" class="mono t-muted" font-size="8">20</text>
+      <text x="931.5" y="458" text-anchor="end" class="mono t-muted" font-size="7.8">MD</text>
+      <text x="845.5" y="486" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Cb</text>
+      <text x="845.5" y="501" class="sans t-ink" font-size="9.4" font-weight="600">cv-bullets</text>
+      <text x="845.5" y="513" class="mono t-muted" font-size="7.6">t04 · draft</text>
+      <rect x="845.5" y="520" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="845.5" y="520" width="67" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.760s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/templates" target="_blank" rel="noopener noreferrer">
+      <rect x="952.0" y="148" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="961.0" y="164" class="mono t-muted" font-size="8">21</text>
+      <text x="1047.0" y="164" text-anchor="end" class="mono t-muted" font-size="7.8">MD</text>
+      <text x="961.0" y="192" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Ac</text>
+      <text x="961.0" y="207" class="sans t-ink" font-size="9.4" font-weight="600">academic-cv</text>
+      <text x="961.0" y="219" class="mono t-muted" font-size="7.6">t05 · research</text>
+      <rect x="961.0" y="226" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="961.0" y="226" width="62" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.800s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/templates" target="_blank" rel="noopener noreferrer">
+      <rect x="1067.5" y="148" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="1076.5" y="164" class="mono t-muted" font-size="8">22</text>
+      <text x="1162.5" y="164" text-anchor="end" class="mono t-muted" font-size="7.8">MD</text>
+      <text x="1076.5" y="192" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Cl</text>
+      <text x="1076.5" y="207" class="sans t-ink" font-size="9.4" font-weight="600">cover-letter</text>
+      <text x="1076.5" y="219" class="mono t-muted" font-size="7.6">t06 · letter</text>
+      <rect x="1076.5" y="226" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="1076.5" y="226" width="58" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.840s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/templates" target="_blank" rel="noopener noreferrer">
+      <rect x="952.0" y="246" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="961.0" y="262" class="mono t-muted" font-size="8">23</text>
+      <text x="1047.0" y="262" text-anchor="end" class="mono t-muted" font-size="7.8">MD</text>
+      <text x="961.0" y="290" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Ps</text>
+      <text x="961.0" y="305" class="sans t-ink" font-size="9.4" font-weight="600">pers-stmt</text>
+      <text x="961.0" y="317" class="mono t-muted" font-size="7.6">t07 · funding</text>
+      <rect x="961.0" y="324" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="961.0" y="324" width="57" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.880s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/templates" target="_blank" rel="noopener noreferrer">
+      <rect x="1067.5" y="246" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="1076.5" y="262" class="mono t-muted" font-size="8">24</text>
+      <text x="1162.5" y="262" text-anchor="end" class="mono t-muted" font-size="7.8">MD</text>
+      <text x="1076.5" y="290" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Sb</text>
+      <text x="1076.5" y="305" class="sans t-ink" font-size="9.4" font-weight="600">story-bank</text>
+      <text x="1076.5" y="317" class="mono t-muted" font-size="7.6">t08 · stories</text>
+      <rect x="1076.5" y="324" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="1076.5" y="324" width="64" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.920s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/templates" target="_blank" rel="noopener noreferrer">
+      <rect x="952.0" y="344" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="961.0" y="360" class="mono t-muted" font-size="8">25</text>
+      <text x="1047.0" y="360" text-anchor="end" class="mono t-muted" font-size="7.8">MD</text>
+      <text x="961.0" y="388" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Rf</text>
+      <text x="961.0" y="403" class="sans t-ink" font-size="9.4" font-weight="600">ref-request</text>
+      <text x="961.0" y="415" class="mono t-muted" font-size="7.6">t09 · email</text>
+      <rect x="961.0" y="422" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="961.0" y="422" width="48" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:0.960s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/templates" target="_blank" rel="noopener noreferrer">
+      <rect x="1067.5" y="344" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="1076.5" y="360" class="mono t-muted" font-size="8">26</text>
+      <text x="1162.5" y="360" text-anchor="end" class="mono t-muted" font-size="7.8">CS</text>
+      <text x="1076.5" y="388" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">At</text>
+      <text x="1076.5" y="403" class="sans t-ink" font-size="9.4" font-weight="600">app-tracker</text>
+      <text x="1076.5" y="415" class="mono t-muted" font-size="7.6">t10 · pipe</text>
+      <rect x="1076.5" y="422" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="1076.5" y="422" width="58" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:1.000s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/templates" target="_blank" rel="noopener noreferrer">
+      <rect x="952.0" y="442" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="961.0" y="458" class="mono t-muted" font-size="8">27</text>
+      <text x="1047.0" y="458" text-anchor="end" class="mono t-muted" font-size="7.8">MD</text>
+      <text x="961.0" y="486" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Oc</text>
+      <text x="961.0" y="501" class="sans t-ink" font-size="9.4" font-weight="600">offer-comp</text>
+      <text x="961.0" y="513" class="mono t-muted" font-size="7.6">t11 · terms</text>
+      <rect x="961.0" y="520" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="961.0" y="520" width="53" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:1.040s" />
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv/tree/main/templates" target="_blank" rel="noopener noreferrer">
+      <rect x="1067.5" y="442" width="104" height="88" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1" class="" />
+      <text x="1076.5" y="458" class="mono t-muted" font-size="8">28</text>
+      <text x="1162.5" y="458" text-anchor="end" class="mono t-muted" font-size="7.8">MD</text>
+      <text x="1076.5" y="486" class="sans" font-size="23" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">Eg</text>
+      <text x="1076.5" y="501" class="sans t-ink" font-size="9.4" font-weight="600">gap-log</text>
+      <text x="1076.5" y="513" class="mono t-muted" font-size="7.6">t12 · gaps</text>
+      <rect x="1076.5" y="520" width="86" height="3.2" rx="1.6" fill="var(--track)" />
+      <rect x="1076.5" y="520" width="60" height="3.2" rx="1.6" fill="var(--g2)" class="pt-bar" style="animation-delay:1.080s" />
+    </a>
+  </g>
+
+  <line x1="28" y1="544" x2="1172" y2="544" stroke="var(--rule)" stroke-width="1" />
+  <text x="28" y="562" class="mono t-muted" font-size="8.6">Click any tile · SC = Subskill · MD = Markdown · CS = CSV · PY = Python</text>
+  <text x="1172" y="562" text-anchor="end" class="mono t-ink2" font-size="8.6">Templates are scaffolds, not evidence</text>
+</svg>

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 268" width="1200" height="268" role="img" aria-labelledby="proofcv-pipeline-title proofcv-pipeline-desc">
+  <title id="proofcv-pipeline-title">Proof CV Evidence-First Pipeline</title>
+  <desc id="proofcv-pipeline-desc">Six circular sigil stages with directional connectors and a dashed return feedback loop connecting handoff back to intake.</desc>
+  <style>
+  :root {
+    --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+    --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+    --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+    --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+    --accent: #38BDF8; --accent-soft: rgba(56,189,248,0.11);
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+      --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+      --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+      --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+      --accent: #0284C7; --accent-soft: rgba(2,132,199,0.09);
+    }
+  }
+  .sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .t-ink { fill: var(--ink); }
+  .t-ink2 { fill: var(--ink-2); }
+  .t-muted { fill: var(--muted); }
+  .t-accent { fill: var(--accent); }
+
+    .pl-seg {
+      fill: none;
+      stroke-dasharray: 100;
+      stroke-dashoffset: 100;
+      animation: plPass 10s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .pl-node {
+      animation: plNode 10s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .pl-return {
+      fill: none;
+      stroke: var(--accent);
+      stroke-opacity: 0.65;
+      stroke-width: 1.4;
+      stroke-dasharray: 6 5;
+      animation: plMarch 10s linear infinite;
+    }
+    @keyframes plPass {
+      0% { stroke-dashoffset: 100; }
+      28% { stroke-dashoffset: 0; }
+      72% { stroke-dashoffset: 0; }
+      90% { stroke-dashoffset: 100; }
+      100% { stroke-dashoffset: 100; }
+    }
+    @keyframes plNode {
+      0%, 100% { opacity: 0.68; }
+      22%, 72% { opacity: 1; }
+    }
+    @keyframes plMarch {
+      0% { stroke-dashoffset: 44; }
+      100% { stroke-dashoffset: 0; }
+    }
+  
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+      stroke-dashoffset: 0 !important;
+      transform: none !important;
+      opacity: 1 !important;
+    }
+  }
+  </style>
+  <g>
+    <text x="28" y="42" class="sans t-ink" font-size="23" font-weight="800" letter-spacing="-0.03em">EVIDENCE-FIRST PIPELINE</text>
+    <text x="1172" y="40" text-anchor="end" class="mono t-muted" font-size="9.5" letter-spacing="0.06em">6 SIGIL STAGES · QUALITY LOOP</text>
+    <line x1="28" y1="54" x2="1172" y2="54" stroke="var(--rule)" stroke-width="1" />
+  </g>
+
+  <g>
+    <line x1="150" y1="128" x2="266" y2="128" pathLength="100" stroke="var(--g2)" stroke-width="1.6" stroke-linecap="round" class="pl-seg" style="animation-delay:0.00s" />
+    <path d="M 260 123.5 L 266 128 L 260 132.5" fill="none" stroke="var(--g2)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="346" y1="128" x2="462" y2="128" pathLength="100" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" class="pl-seg" style="animation-delay:0.08s" />
+    <path d="M 456 123.5 L 462 128 L 456 132.5" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="542" y1="128" x2="658" y2="128" pathLength="100" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" class="pl-seg" style="animation-delay:0.16s" />
+    <path d="M 652 123.5 L 658 128 L 652 132.5" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="738" y1="128" x2="854" y2="128" pathLength="100" stroke="var(--g2)" stroke-width="1.6" stroke-linecap="round" class="pl-seg" style="animation-delay:0.24s" />
+    <path d="M 848 123.5 L 854 128 L 848 132.5" fill="none" stroke="var(--g2)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="934" y1="128" x2="1050" y2="128" pathLength="100" stroke="var(--g2)" stroke-width="1.6" stroke-linecap="round" class="pl-seg" style="animation-delay:0.32s" />
+    <path d="M 1044 123.5 L 1050 128 L 1044 132.5" fill="none" stroke="var(--g2)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    <g class="pl-node" style="animation-delay:0.00s">
+      
+      <circle cx="110" cy="128" r="30" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.3" />
+      <g transform="translate(110, 128)">
+        <path d="M -7 -5 H 7 M -7 0 H 7 M -7 5 H 2" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <text x="110" y="178" text-anchor="middle" class="sans" font-size="11.4" font-weight="700" fill="var(--ink)">01 Intake</text>
+      <text x="110" y="193" text-anchor="middle" class="mono t-muted" font-size="8.6">scope &amp; files</text>
+    </g>
+    <g class="pl-node" style="animation-delay:0.07s">
+      
+      <circle cx="306" cy="128" r="30" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.3" />
+      <g transform="translate(306, 128)">
+        <path d="M -6 -6 H 6 V 6 H -6 Z M -2 -2 H 2 V 2 H -2 Z" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <text x="306" y="178" text-anchor="middle" class="sans" font-size="11.4" font-weight="700" fill="var(--ink)">02 Decode</text>
+      <text x="306" y="193" text-anchor="middle" class="mono t-muted" font-size="8.6">target criteria</text>
+    </g>
+    <g class="pl-node" style="animation-delay:0.14s">
+      <circle cx="502" cy="128" r="37" fill="none" stroke="var(--accent)" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.6" />
+      <circle cx="502" cy="128" r="30" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.8" />
+      <g transform="translate(502, 128)">
+        <path d="M -7 -4 H 7 M -7 1 H 7 M -7 6 H 3 M 4 -7 V -1" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <text x="502" y="178" text-anchor="middle" class="sans" font-size="11.4" font-weight="700" fill="var(--accent)">03 Ledger</text>
+      <text x="502" y="193" text-anchor="middle" class="mono t-muted" font-size="8.6">source IDs</text>
+    </g>
+    <g class="pl-node" style="animation-delay:0.21s">
+      
+      <circle cx="698" cy="128" r="30" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.3" />
+      <g transform="translate(698, 128)">
+        <path d="M -6 7 L 5 -6 M 1 -6 H 5 V -2" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <text x="698" y="178" text-anchor="middle" class="sans" font-size="11.4" font-weight="700" fill="var(--ink)">04 Draft</text>
+      <text x="698" y="193" text-anchor="middle" class="mono t-muted" font-size="8.6">CV &amp; letters</text>
+    </g>
+    <g class="pl-node" style="animation-delay:0.28s">
+      
+      <circle cx="894" cy="128" r="30" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.3" />
+      <g transform="translate(894, 128)">
+        <path d="M 0 -8 L 7 -4 V 1 C 7 5 3.5 7 0 8.5 C -3.5 7 -7 5 -7 1 V -4 Z M -3 0 L -0.5 2.5 L 3.5 -2" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <text x="894" y="178" text-anchor="middle" class="sans" font-size="11.4" font-weight="700" fill="var(--ink)">05 Verify</text>
+      <text x="894" y="193" text-anchor="middle" class="mono t-muted" font-size="8.6">claim audit</text>
+    </g>
+    <g class="pl-node" style="animation-delay:0.35s">
+      
+      <circle cx="1090" cy="128" r="30" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.3" />
+      <g transform="translate(1090, 128)">
+        <path d="M -7 5 H 7 M 0 -6 V 2 M -4 -1 L 0 3 L 4 -1" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <text x="1090" y="178" text-anchor="middle" class="sans" font-size="11.4" font-weight="700" fill="var(--ink)">06 Handoff</text>
+      <text x="1090" y="193" text-anchor="middle" class="mono t-muted" font-size="8.6">human submits</text>
+    </g>
+  </g>
+
+  <!-- U-turn dashed return arc below subtitles -->
+  <g>
+    <path d="M 1090 202 L 1090 226 Q 1090 236 1080 236 L 120 236 Q 110 236 110 226 L 110 206" class="pl-return" />
+    <path d="M 105.5 212 L 110 205 L 114.5 212" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="468" y="226" width="264" height="19" rx="9.5" fill="var(--node-bg)" stroke="var(--rule)" stroke-width="0.9" />
+    <text x="600" y="238.5" text-anchor="middle" class="mono t-muted" font-size="8.5" letter-spacing="0.04em">Claim Gate · Human Review · Extraction QA</text>
+  </g>
+</svg>

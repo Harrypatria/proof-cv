@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 426" width="1200" height="426" role="img" aria-labelledby="proofcv-harnesses-title proofcv-harnesses-desc">
+  <title id="proofcv-harnesses-title">Proof CV Case Study and Harness Compatibility Matrix</title>
+  <desc id="proofcv-harnesses-desc">Vertical timeline of synthetic case study PROJ-001 beside qualitative integration status rows for six agent harnesses.</desc>
+  <style>
+  :root {
+    --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+    --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+    --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+    --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+    --accent: #38BDF8; --accent-soft: rgba(56,189,248,0.11);
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+      --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+      --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+      --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+      --accent: #0284C7; --accent-soft: rgba(2,132,199,0.09);
+    }
+  }
+  .sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .t-ink { fill: var(--ink); }
+  .t-ink2 { fill: var(--ink-2); }
+  .t-muted { fill: var(--muted); }
+  .t-accent { fill: var(--accent); }
+
+    .hc-bar {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: hcSweep 12s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .hc-glow {
+      animation: hcSweep 12s cubic-bezier(0.22, 1, 0.36, 1) infinite, hcPulse 6s ease-in-out infinite;
+    }
+    @keyframes hcSweep {
+      0% { transform: scaleX(0.32); opacity: 0.45; }
+      24% { transform: scaleX(1); opacity: 1; }
+      72% { transform: scaleX(1); opacity: 1; }
+      90% { transform: scaleX(0.38); opacity: 0.55; }
+      100% { transform: scaleX(0.32); opacity: 0.45; }
+    }
+    @keyframes hcPulse {
+      0%, 100% { fill-opacity: 0.82; }
+      50% { fill-opacity: 1; }
+    }
+  
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+      stroke-dashoffset: 0 !important;
+      transform: none !important;
+      opacity: 1 !important;
+    }
+  }
+  </style>
+  <g>
+    <text x="28" y="46" class="sans t-ink" font-size="25" font-weight="800" letter-spacing="-0.03em">CASE STUDY &amp; HARNESS MATRIX</text>
+    <text x="1172" y="44" text-anchor="end" class="mono t-muted" font-size="9.5" letter-spacing="0.05em">SYNTHETIC PROJ-001 · 6 INTEGRATIONS</text>
+    <line x1="28" y1="60" x2="1172" y2="60" stroke="var(--rule)" stroke-width="1" />
+  </g>
+
+  <g>
+    <text x="28" y="96" class="mono t-muted" font-size="8.6" font-weight="600" letter-spacing="0.07em">WORKED EXAMPLE · REPORTING DASHBOARD</text>
+    <line x1="56" y1="132" x2="56" y2="348" stroke="var(--rule)" stroke-width="1.5" />
+    <circle cx="56" cy="132" r="6" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.8" />
+    <text x="78" y="129" class="mono" font-size="9" font-weight="600" letter-spacing="0.04em" fill="var(--ink)">BEFORE · GENERIC BULLET</text>
+    <text x="78" y="146" class="sans t-muted" font-size="10.4">Vague ownership · untestable method · unmeasured outcome</text>
+    <circle cx="56" cy="204" r="6" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.8" />
+    <text x="78" y="201" class="mono" font-size="9" font-weight="600" letter-spacing="0.04em" fill="var(--accent)">SUBSKILL 03 · EVIDENCE-FINDER</text>
+    <text x="78" y="218" class="sans t-muted" font-size="10.4">Links claim to synthetic record [EVIDENCE:PROJ-001]</text>
+    <circle cx="56" cy="276" r="6" fill="var(--g2)" stroke="var(--g2)" stroke-width="1.8" />
+    <text x="78" y="273" class="mono" font-size="9" font-weight="600" letter-spacing="0.04em" fill="var(--ink)">SUBSKILL 04 · RESUME-WRITER</text>
+    <text x="78" y="290" class="sans t-muted" font-size="10.4">3 dashboard views · 6 spreadsheets · 4-person ops team</text>
+    <circle cx="56" cy="348" r="6" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.8" />
+    <text x="78" y="345" class="mono" font-size="9" font-weight="600" letter-spacing="0.04em" fill="var(--accent)">AFTER · SOURCE-LINKED SENTENCE</text>
+    <text x="78" y="362" class="sans t-muted" font-size="10.4">Prep reduced 90 → 35 min (2025 team time log)</text>
+  </g>
+
+  <line x1="522" y1="84" x2="522" y2="378" stroke="var(--rule)" stroke-width="1" />
+
+  <g>
+    <text x="560" y="96" class="mono t-muted" font-size="8.6" font-weight="600" letter-spacing="0.07em">AGENT HARNESS INTEGRATION PATHS</text>
+    <text x="560" y="122" class="sans" font-size="11" font-weight="700" fill="var(--accent)">01  Claude Code</text>
+    <text x="980" y="122" text-anchor="end" class="mono t-muted" font-size="8.4">.claude-plugin/plugin.json</text>
+    <rect x="560" y="132" width="420" height="10" rx="5" fill="var(--track)" />
+    <rect x="560" y="132" width="420" height="10" rx="5" fill="var(--accent)" class="hc-bar hc-glow" style="animation-delay:0.00s" />
+    <rect x="998" y="128" width="154" height="19" rx="9.5" fill="none" stroke="var(--accent)" stroke-width="1"  />
+    <text x="1075" y="140.5" text-anchor="middle" class="mono" font-size="8.6" font-weight="500" fill="var(--accent)">Validated locally</text>
+    <text x="560" y="166" class="sans" font-size="11" font-weight="700" fill="var(--ink)">02  OpenAI / Codex</text>
+    <text x="980" y="166" text-anchor="end" class="mono t-muted" font-size="8.4">plugin.json · .codex-plugin/</text>
+    <rect x="560" y="176" width="420" height="10" rx="5" fill="var(--track)" />
+    <rect x="560" y="176" width="361" height="10" rx="5" fill="var(--g2)" class="hc-bar" style="animation-delay:0.06s" />
+    <rect x="998" y="172" width="154" height="19" rx="9.5" fill="none" stroke="var(--rule)" stroke-width="1"  />
+    <text x="1075" y="184.5" text-anchor="middle" class="mono" font-size="8.6" font-weight="500" fill="var(--ink-2)">Overlay parses</text>
+    <text x="560" y="210" class="sans" font-size="11" font-weight="700" fill="var(--ink)">03  Cursor</text>
+    <text x="980" y="210" text-anchor="end" class="mono t-muted" font-size="8.4">.cursor-plugin/plugin.json</text>
+    <rect x="560" y="220" width="420" height="10" rx="5" fill="var(--track)" />
+    <rect x="560" y="220" width="361" height="10" rx="5" fill="var(--g2)" class="hc-bar" style="animation-delay:0.12s" />
+    <rect x="998" y="216" width="154" height="19" rx="9.5" fill="none" stroke="var(--rule)" stroke-width="1"  />
+    <text x="1075" y="228.5" text-anchor="middle" class="mono" font-size="8.6" font-weight="500" fill="var(--ink-2)">Manifest checked</text>
+    <text x="560" y="254" class="sans" font-size="11" font-weight="700" fill="var(--ink)">04  Gemini CLI</text>
+    <text x="980" y="254" text-anchor="end" class="mono t-muted" font-size="8.4">gemini-extension.json</text>
+    <rect x="560" y="264" width="420" height="10" rx="5" fill="var(--track)" />
+    <rect x="560" y="264" width="361" height="10" rx="5" fill="var(--g2)" class="hc-bar" style="animation-delay:0.18s" />
+    <rect x="998" y="260" width="154" height="19" rx="9.5" fill="none" stroke="var(--rule)" stroke-width="1"  />
+    <text x="1075" y="272.5" text-anchor="middle" class="mono" font-size="8.6" font-weight="500" fill="var(--ink-2)">Manifest checked</text>
+    <text x="560" y="298" class="sans" font-size="11" font-weight="700" fill="var(--ink)">05  OpenCode</text>
+    <text x="980" y="298" text-anchor="end" class="mono t-muted" font-size="8.4">.opencode/ · AGENTS.md</text>
+    <rect x="560" y="308" width="420" height="10" rx="5" fill="var(--track)" />
+    <rect x="560" y="308" width="235" height="10" rx="5" fill="none" stroke="var(--g3)" stroke-width="1.2" stroke-dasharray="4 3" class="hc-bar" style="animation-delay:0.24s" />
+    <rect x="998" y="304" width="154" height="19" rx="9.5" fill="none" stroke="var(--rule)" stroke-width="1" stroke-dasharray="3 2" />
+    <text x="1075" y="316.5" text-anchor="middle" class="mono" font-size="8.6" font-weight="500" fill="var(--ink-2)">Guidance only</text>
+    <text x="560" y="342" class="sans" font-size="11" font-weight="700" fill="var(--ink)">06  Agent Skills</text>
+    <text x="980" y="342" text-anchor="end" class="mono t-muted" font-size="8.4">skills/proof-cv/SKILL.md</text>
+    <rect x="560" y="352" width="420" height="10" rx="5" fill="var(--track)" />
+    <rect x="560" y="352" width="235" height="10" rx="5" fill="none" stroke="var(--g3)" stroke-width="1.2" stroke-dasharray="4 3" class="hc-bar" style="animation-delay:0.30s" />
+    <rect x="998" y="348" width="154" height="19" rx="9.5" fill="none" stroke="var(--rule)" stroke-width="1" stroke-dasharray="3 2" />
+    <text x="1075" y="360.5" text-anchor="middle" class="mono" font-size="8.6" font-weight="500" fill="var(--ink-2)">Portable entry</text>
+  </g>
+
+  <line x1="28" y1="392" x2="1172" y2="392" stroke="var(--rule)" stroke-width="1" />
+  <text x="28" y="410" class="mono t-muted" font-size="8.6">Synthetic training scenario · Integration paths only, not vendor certification</text>
+  <text x="1172" y="410" text-anchor="end" class="mono t-ink2" font-size="8.6">No invented percentages</text>
+</svg>
